@@ -22,7 +22,7 @@ for name, expected in manifest.items():
     if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != expected.lower():
         errors.append('Scientific artifact mismatch: ' + name)
 
-documents = [ROOT / name for name in ['README.md', 'CONTRIBUTING.md', 'SECURITY.md', 'CHANGELOG.md']]
+documents = [p for p in ROOT.glob('*.md') if p.name != 'GITHUB_PUBLICATION_REPORT.md']
 documents += list((ROOT / 'docs').rglob('*.md'))
 link_count = 0
 for path in documents:
@@ -51,8 +51,7 @@ for path in (ROOT / 'docs').rglob('*.svg'):
     except ET.ParseError as error:
         errors.append(f'Invalid SVG {path}: {error}')
 
-print(f'Checked {len(manifest)} scientific hashes, {len(documents)} curated documents and {link_count} local links.')
-print('Historical stage reports retain references to local-only evidence; these are outside the curated guide link check.')
+print(f'Checked {len(manifest)} scientific hashes, the frozen dataset, {len(documents)} documents and {link_count} local links.')
 for error in errors:
     print(error)
 sys.exit(bool(errors))

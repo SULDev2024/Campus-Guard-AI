@@ -1,3 +1,5 @@
+> Publication note: historical measurements below are unchanged. Older local-only evidence paths are shown as code; use the [restored screenshot gallery](docs/SCREENSHOTS.md) for public application captures. Original report copies are retained in the local publication backup.
+
 # CampusGuard AI: Stage 8.3 performance optimization
 
 ## Measured outcome
@@ -43,7 +45,7 @@ The shared Three.js renderer chunk is a cache boundary for a rarely changing dep
 | hazard | before | 3 | 2.786 | 2.94 | 0.3 | 2.974 | 2.44 | 2.978 |
 | hazard | after | 3 | 6.285 | 5.958 | 0.569 | 6.844 | 5.953 | 6.942 |
 
-![Measured rendering comparison](data/stage8_3/rendering-comparison.png)
+Measured rendering comparison (local historical evidence: `data/stage8_3/rendering-comparison.png`)
 
 ## Time until the building renders
 

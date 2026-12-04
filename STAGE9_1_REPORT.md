@@ -1,3 +1,5 @@
+> Publication note: historical measurements below are unchanged. Older local-only evidence paths are shown as code; use the [restored screenshot gallery](docs/SCREENSHOTS.md) for public application captures. Original report copies are retained in the local publication backup.
+
 # Stage 9.1 — Advanced indoor navigation and intelligent labels
 
 Combined implementation report for Sections 1–43. Verified on 3 December 2026. Stage 9.1 extends the existing Vite/Three.js application and shared navigation renderer. The physical building JSON, route graph, backend policies and saved experiments were not changed.
@@ -78,7 +80,7 @@ Actual measurements use the same script, Chrome 158.0.8127.89, SwiftShader softw
 
 The final measurements explicitly reset simulated hazards/overrides and record authorized post-shaking clearance before sampling; the active route and walking-line count are saved. The baseline used the already-running demo. Database age, background machine load and run order were not controlled, so this is not an isolated causal estimate of the label controller’s speed.
 
-Raw results: [before](data/stage9_1/before-performance.json), [after](data/stage9_1/after-performance.json). Geometry/draw/heap samples are included in those files. JavaScript heap varies with garbage collection; no leak claim is based on a single heap sample. The repeat-navigation test checks stable label/geometry counts directly. The production build retains the existing >500 kB shared Three.js chunk warning.
+Raw results: before (local historical evidence: `data/stage9_1/before-performance.json`), after (local historical evidence: `data/stage9_1/after-performance.json`). Geometry/draw/heap samples are included in those files. JavaScript heap varies with garbage collection; no leak claim is based on a single heap sample. The repeat-navigation test checks stable label/geometry counts directly. The production build retains the existing >500 kB shared Three.js chunk warning.
 
 ## Verification and corrections — Sections 21–22, 40
 
@@ -110,41 +112,41 @@ Initial failures are retained rather than hidden. Visual inspection exposed over
 
 All 23 required PNG paths are listed below. Missing files at report generation: **0**. Before/after pairs use the same 1440×900 viewport and matching room-pair/preference where practical. Automatic camera positioning changes the after viewing angle intentionally. Images are actual application captures; no synthetic app screenshots were used.
 
-- [stage9.1-before-route-306-101.png](screenshots/stage9.1-before-route-306-101.png)
-- [stage9.1-after-route-306-101.png](screenshots/stage9.1-after-route-306-101.png)
-- [stage9.1-route-101-306.png](screenshots/stage9.1-route-101-306.png)
-- [stage9.1-intermediate-floor.png](screenshots/stage9.1-intermediate-floor.png)
-- [stage9.1-transparent-walls.png](screenshots/stage9.1-transparent-walls.png)
-- [stage9.1-low-wall-cutaway.png](screenshots/stage9.1-low-wall-cutaway.png)
-- [stage9.1-expanded-floor-spacing.png](screenshots/stage9.1-expanded-floor-spacing.png)
-- [stage9.1-step-by-step-navigation.png](screenshots/stage9.1-step-by-step-navigation.png)
-- [stage9.1-elevator-route.png](screenshots/stage9.1-elevator-route.png)
-- [stage9.1-same-floor-route.png](screenshots/stage9.1-same-floor-route.png)
-- [stage9.1-emergency-route.png](screenshots/stage9.1-emergency-route.png)
-- [stage9.1-emergency-rerouting.png](screenshots/stage9.1-emergency-rerouting.png)
-- [stage9.1-mobile-navigation.png](screenshots/stage9.1-mobile-navigation.png)
-- [stage9.1-labels-before.png](screenshots/stage9.1-labels-before.png)
-- [stage9.1-labels-after.png](screenshots/stage9.1-labels-after.png)
-- [stage9.1-compact-start-destination.png](screenshots/stage9.1-compact-start-destination.png)
-- [stage9.1-entrance-exit-markers.png](screenshots/stage9.1-entrance-exit-markers.png)
-- [stage9.1-room-label-hover.png](screenshots/stage9.1-room-label-hover.png)
-- [stage9.1-exit-label-hover.png](screenshots/stage9.1-exit-label-hover.png)
-- [stage9.1-smart-labels.png](screenshots/stage9.1-smart-labels.png)
-- [stage9.1-minimal-labels.png](screenshots/stage9.1-minimal-labels.png)
-- [stage9.1-expanded-floors-labels.png](screenshots/stage9.1-expanded-floors-labels.png)
-- [stage9.1-mobile-label-selection.png](screenshots/stage9.1-mobile-label-selection.png)
+- stage9.1-before-route-306-101.png (local historical evidence: `screenshots/stage9.1-before-route-306-101.png`)
+- stage9.1-after-route-306-101.png (local historical evidence: `screenshots/stage9.1-after-route-306-101.png`)
+- stage9.1-route-101-306.png (local historical evidence: `screenshots/stage9.1-route-101-306.png`)
+- stage9.1-intermediate-floor.png (local historical evidence: `screenshots/stage9.1-intermediate-floor.png`)
+- stage9.1-transparent-walls.png (local historical evidence: `screenshots/stage9.1-transparent-walls.png`)
+- stage9.1-low-wall-cutaway.png (local historical evidence: `screenshots/stage9.1-low-wall-cutaway.png`)
+- stage9.1-expanded-floor-spacing.png (local historical evidence: `screenshots/stage9.1-expanded-floor-spacing.png`)
+- stage9.1-step-by-step-navigation.png (local historical evidence: `screenshots/stage9.1-step-by-step-navigation.png`)
+- stage9.1-elevator-route.png (local historical evidence: `screenshots/stage9.1-elevator-route.png`)
+- stage9.1-same-floor-route.png (local historical evidence: `screenshots/stage9.1-same-floor-route.png`)
+- stage9.1-emergency-route.png (local historical evidence: `screenshots/stage9.1-emergency-route.png`)
+- stage9.1-emergency-rerouting.png (local historical evidence: `screenshots/stage9.1-emergency-rerouting.png`)
+- stage9.1-mobile-navigation.png (local historical evidence: `screenshots/stage9.1-mobile-navigation.png`)
+- stage9.1-labels-before.png (local historical evidence: `screenshots/stage9.1-labels-before.png`)
+- stage9.1-labels-after.png (local historical evidence: `screenshots/stage9.1-labels-after.png`)
+- stage9.1-compact-start-destination.png (local historical evidence: `screenshots/stage9.1-compact-start-destination.png`)
+- stage9.1-entrance-exit-markers.png (local historical evidence: `screenshots/stage9.1-entrance-exit-markers.png`)
+- stage9.1-room-label-hover.png (local historical evidence: `screenshots/stage9.1-room-label-hover.png`)
+- stage9.1-exit-label-hover.png (local historical evidence: `screenshots/stage9.1-exit-label-hover.png`)
+- stage9.1-smart-labels.png (local historical evidence: `screenshots/stage9.1-smart-labels.png`)
+- stage9.1-minimal-labels.png (local historical evidence: `screenshots/stage9.1-minimal-labels.png`)
+- stage9.1-expanded-floors-labels.png (local historical evidence: `screenshots/stage9.1-expanded-floors-labels.png`)
+- stage9.1-mobile-label-selection.png (local historical evidence: `screenshots/stage9.1-mobile-label-selection.png`)
 
 A short actual browser recording is saved as `data/stage9_1/stage9.1-navigation-demo.webm`. Longer development recordings, when retained, are in `data/stage9_1/video`.
 
 Before/after route comparison:
 
-![Before: Room 306 to 101](screenshots/stage9.1-before-route-306-101.png)
+Before: Room 306 to 101 (local historical evidence: `screenshots/stage9.1-before-route-306-101.png`)
 
-![After: Room 306 to 101](screenshots/stage9.1-after-route-306-101.png)
+After: Room 306 to 101 (local historical evidence: `screenshots/stage9.1-after-route-306-101.png`)
 
 ## Preservation — Sections 1, 22, 25, 43
 
-The SHA-256 check covers the original submission ZIP and all **72** files under `evaluation_results`: **73 files, zero changes**. See [integrity results](data/stage9_1/preservation-results.json) and both manifests. The submission ZIP remains:
+The SHA-256 check covers the original submission ZIP and all **72** files under `evaluation_results`: **73 files, zero changes**. See integrity results (local historical evidence: `data/stage9_1/preservation-results.json`) and both manifests. The submission ZIP remains:
 
 `EC940F99B74DB92E53D949AD6B63BD23A367D1C7D5041BF5C3D1A509C646BD00`
 
