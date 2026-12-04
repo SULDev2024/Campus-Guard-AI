@@ -5,3 +5,4 @@
 *.ps1 text eol=crlf
 # Original scientific evidence must retain exact SHA-256 bytes on every platform.
 evaluation_results/** -text
+backend/evaluation/assistant_dataset.json -text

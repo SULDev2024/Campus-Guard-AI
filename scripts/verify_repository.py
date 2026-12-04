@@ -12,6 +12,10 @@ errors = []
 building_path = ROOT / 'frontend/src/data/building.json'
 if not building_path.is_file():
     errors.append('Required canonical building model is missing')
+dataset = ROOT / 'backend/evaluation/assistant_dataset.json'
+expected_dataset_hash = dataset.with_suffix('.sha256').read_text().strip()
+if hashlib.sha256(dataset.read_bytes()).hexdigest() != expected_dataset_hash:
+    errors.append('Frozen assistant dataset hash mismatch')
 manifest = json.loads((ROOT / 'docs/evidence/scientific-artifact-hashes.json').read_text())
 for name, expected in manifest.items():
     path = ROOT / name.replace('\\', '/')
