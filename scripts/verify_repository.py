@@ -9,6 +9,9 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 errors = []
+building_path = ROOT / 'frontend/src/data/building.json'
+if not building_path.is_file():
+    errors.append('Required canonical building model is missing')
 manifest = json.loads((ROOT / 'docs/evidence/scientific-artifact-hashes.json').read_text())
 for name, expected in manifest.items():
     path = ROOT / name.replace('\\', '/')

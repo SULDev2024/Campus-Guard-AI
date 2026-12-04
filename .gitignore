@@ -8,8 +8,8 @@ __pycache__/
 frontend/dist/
 backend/artifacts/
 # Local state, environments and recoverable evidence
-data/
-backend/data/
+/data/
+/backend/data/
 .env
 .env.*
 !.env.example

@@ -1,0 +1,1998 @@
+{
+  "buildingId": "campusguard-demo-building",
+  "name": "North Quad Academic Center",
+  "fictionalDemo": true,
+  "units": "meters",
+  "dimensions": {
+    "width": 34,
+    "depth": 15,
+    "floorHeight": 4
+  },
+  "floors": [
+    {
+      "id": "floor-1",
+      "name": "Floor 1",
+      "level": 1,
+      "elevation": 0,
+      "floorPlate": {
+        "x": 0,
+        "z": -7.5,
+        "width": 34,
+        "depth": 15
+      },
+      "corridor": {
+        "id": "floor-1-corridor",
+        "x": 3.5,
+        "z": -1.5,
+        "width": 27,
+        "depth": 3,
+        "height": 3.2
+      },
+      "rooms": [
+        {
+          "id": "room-101",
+          "number": "101",
+          "name": "North Classroom 1",
+          "floorId": "floor-1",
+          "position": {
+            "x": 8.25,
+            "z": 4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "north",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-102",
+          "number": "102",
+          "name": "North Classroom 2",
+          "floorId": "floor-1",
+          "position": {
+            "x": 16.75,
+            "z": 4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "north",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-103",
+          "number": "103",
+          "name": "North Classroom 3",
+          "floorId": "floor-1",
+          "position": {
+            "x": 25.25,
+            "z": 4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "north",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-104",
+          "number": "104",
+          "name": "South Classroom 1",
+          "floorId": "floor-1",
+          "position": {
+            "x": 8.25,
+            "z": -4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "south",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-105",
+          "number": "105",
+          "name": "South Classroom 2",
+          "floorId": "floor-1",
+          "position": {
+            "x": 16.75,
+            "z": -4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "south",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-106",
+          "number": "106",
+          "name": "South Classroom 3",
+          "floorId": "floor-1",
+          "position": {
+            "x": 25.25,
+            "z": -4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "south",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        }
+      ],
+      "walls": [
+        {
+          "id": "room-101-corridor-wall-1",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 7.625,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-101-corridor-wall-2",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 8.875,
+            "z": 1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-101-outer-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": 7.0
+          },
+          "to": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-101-left-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 4.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-101-right-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-102-corridor-wall-1",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 16.125,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-102-corridor-wall-2",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 17.375,
+            "z": 1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-102-outer-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "to": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-102-left-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-102-right-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-103-corridor-wall-1",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 24.625,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-103-corridor-wall-2",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 25.875,
+            "z": 1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-103-outer-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "to": {
+            "x": 29.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-103-left-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-103-right-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 29.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-104-corridor-wall-1",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 7.625,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-104-corridor-wall-2",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 8.875,
+            "z": -1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-104-outer-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": -7.0
+          },
+          "to": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-104-left-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 4.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-104-right-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-105-corridor-wall-1",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 16.125,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-105-corridor-wall-2",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 17.375,
+            "z": -1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-105-outer-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "to": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-105-left-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-105-right-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-106-corridor-wall-1",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 24.625,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-106-corridor-wall-2",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 25.875,
+            "z": -1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-106-outer-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "to": {
+            "x": 29.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-106-left-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-106-right-wall",
+          "floorId": "floor-1",
+          "type": "wall",
+          "from": {
+            "x": 29.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        }
+      ]
+    },
+    {
+      "id": "floor-2",
+      "name": "Floor 2",
+      "level": 2,
+      "elevation": 4,
+      "floorPlate": {
+        "x": 0,
+        "z": -7.5,
+        "width": 34,
+        "depth": 15
+      },
+      "corridor": {
+        "id": "floor-2-corridor",
+        "x": 3.5,
+        "z": -1.5,
+        "width": 27,
+        "depth": 3,
+        "height": 3.2
+      },
+      "rooms": [
+        {
+          "id": "room-201",
+          "number": "201",
+          "name": "North Classroom 1",
+          "floorId": "floor-2",
+          "position": {
+            "x": 8.25,
+            "z": 4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "north",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-202",
+          "number": "202",
+          "name": "North Classroom 2",
+          "floorId": "floor-2",
+          "position": {
+            "x": 16.75,
+            "z": 4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "north",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-203",
+          "number": "203",
+          "name": "North Classroom 3",
+          "floorId": "floor-2",
+          "position": {
+            "x": 25.25,
+            "z": 4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "north",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-204",
+          "number": "204",
+          "name": "South Classroom 1",
+          "floorId": "floor-2",
+          "position": {
+            "x": 8.25,
+            "z": -4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "south",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-205",
+          "number": "205",
+          "name": "South Classroom 2",
+          "floorId": "floor-2",
+          "position": {
+            "x": 16.75,
+            "z": -4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "south",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-206",
+          "number": "206",
+          "name": "South Classroom 3",
+          "floorId": "floor-2",
+          "position": {
+            "x": 25.25,
+            "z": -4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "south",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        }
+      ],
+      "walls": [
+        {
+          "id": "room-201-corridor-wall-1",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 7.625,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-201-corridor-wall-2",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 8.875,
+            "z": 1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-201-outer-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": 7.0
+          },
+          "to": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-201-left-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 4.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-201-right-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-202-corridor-wall-1",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 16.125,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-202-corridor-wall-2",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 17.375,
+            "z": 1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-202-outer-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "to": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-202-left-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-202-right-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-203-corridor-wall-1",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 24.625,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-203-corridor-wall-2",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 25.875,
+            "z": 1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-203-outer-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "to": {
+            "x": 29.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-203-left-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-203-right-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 29.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-204-corridor-wall-1",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 7.625,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-204-corridor-wall-2",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 8.875,
+            "z": -1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-204-outer-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": -7.0
+          },
+          "to": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-204-left-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 4.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-204-right-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-205-corridor-wall-1",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 16.125,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-205-corridor-wall-2",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 17.375,
+            "z": -1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-205-outer-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "to": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-205-left-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-205-right-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-206-corridor-wall-1",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 24.625,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-206-corridor-wall-2",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 25.875,
+            "z": -1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-206-outer-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "to": {
+            "x": 29.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-206-left-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-206-right-wall",
+          "floorId": "floor-2",
+          "type": "wall",
+          "from": {
+            "x": 29.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        }
+      ]
+    },
+    {
+      "id": "floor-3",
+      "name": "Floor 3",
+      "level": 3,
+      "elevation": 8,
+      "floorPlate": {
+        "x": 0,
+        "z": -7.5,
+        "width": 34,
+        "depth": 15
+      },
+      "corridor": {
+        "id": "floor-3-corridor",
+        "x": 3.5,
+        "z": -1.5,
+        "width": 27,
+        "depth": 3,
+        "height": 3.2
+      },
+      "rooms": [
+        {
+          "id": "room-301",
+          "number": "301",
+          "name": "North Classroom 1",
+          "floorId": "floor-3",
+          "position": {
+            "x": 8.25,
+            "z": 4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "north",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-302",
+          "number": "302",
+          "name": "North Classroom 2",
+          "floorId": "floor-3",
+          "position": {
+            "x": 16.75,
+            "z": 4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "north",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-303",
+          "number": "303",
+          "name": "North Classroom 3",
+          "floorId": "floor-3",
+          "position": {
+            "x": 25.25,
+            "z": 4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "north",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-304",
+          "number": "304",
+          "name": "South Classroom 1",
+          "floorId": "floor-3",
+          "position": {
+            "x": 8.25,
+            "z": -4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "south",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-305",
+          "number": "305",
+          "name": "South Classroom 2",
+          "floorId": "floor-3",
+          "position": {
+            "x": 16.75,
+            "z": -4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "south",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        },
+        {
+          "id": "room-306",
+          "number": "306",
+          "name": "South Classroom 3",
+          "floorId": "floor-3",
+          "position": {
+            "x": 25.25,
+            "z": -4.5
+          },
+          "dimensions": {
+            "width": 8.5,
+            "depth": 5.0,
+            "height": 3.2
+          },
+          "door": {
+            "wall": "south",
+            "offset": 4.25,
+            "width": 1.25
+          }
+        }
+      ],
+      "walls": [
+        {
+          "id": "room-301-corridor-wall-1",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 7.625,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-301-corridor-wall-2",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 8.875,
+            "z": 1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-301-outer-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": 7.0
+          },
+          "to": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-301-left-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 4.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-301-right-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-302-corridor-wall-1",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 16.125,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-302-corridor-wall-2",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 17.375,
+            "z": 1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-302-outer-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "to": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-302-left-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-302-right-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-303-corridor-wall-1",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 24.625,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-303-corridor-wall-2",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 25.875,
+            "z": 1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": 1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-303-outer-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "to": {
+            "x": 29.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-303-left-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": 1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-303-right-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 29.5,
+            "z": 1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": 7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-304-corridor-wall-1",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 7.625,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-304-corridor-wall-2",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 8.875,
+            "z": -1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-304-outer-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": -7.0
+          },
+          "to": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-304-left-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 4.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 4.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-304-right-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-305-corridor-wall-1",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 16.125,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-305-corridor-wall-2",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 17.375,
+            "z": -1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-305-outer-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "to": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-305-left-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 12.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 12.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-305-right-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-306-corridor-wall-1",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 24.625,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-306-corridor-wall-2",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 25.875,
+            "z": -1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": -1.5
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-306-outer-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "to": {
+            "x": 29.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.18,
+          "material": "exterior"
+        },
+        {
+          "id": "room-306-left-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 21.0,
+            "z": -1.5
+          },
+          "to": {
+            "x": 21.0,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        },
+        {
+          "id": "room-306-right-wall",
+          "floorId": "floor-3",
+          "type": "wall",
+          "from": {
+            "x": 29.5,
+            "z": -1.5
+          },
+          "to": {
+            "x": 29.5,
+            "z": -7.0
+          },
+          "height": 3.2,
+          "thickness": 0.16,
+          "material": "interior"
+        }
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "id": "stair-west",
+      "name": "West Staircase",
+      "position": {
+        "x": 1.75,
+        "z": 0
+      },
+      "dimensions": {
+        "width": 3.5,
+        "depth": 3,
+        "height": 3.2
+      },
+      "connectsFloors": [
+        "floor-1",
+        "floor-2",
+        "floor-3"
+      ]
+    },
+    {
+      "id": "stair-east",
+      "name": "East Staircase",
+      "position": {
+        "x": 32.25,
+        "z": 0
+      },
+      "dimensions": {
+        "width": 3.5,
+        "depth": 3,
+        "height": 3.2
+      },
+      "connectsFloors": [
+        "floor-1",
+        "floor-2",
+        "floor-3"
+      ]
+    }
+  ],
+  "elevator": {
+    "id": "elevator-main",
+    "name": "Central Elevator",
+    "position": {
+      "x": 17,
+      "z": 0
+    },
+    "dimensions": {
+      "width": 2.2,
+      "depth": 2.2
+    },
+    "connectsFloors": [
+      "floor-1",
+      "floor-2",
+      "floor-3"
+    ]
+  },
+  "restrooms": [
+    {
+      "id": "restroom-west",
+      "name": "West Restrooms",
+      "position": {
+        "x": 1.75,
+        "z": 4.75
+      },
+      "dimensions": {
+        "width": 3.5,
+        "depth": 3.5
+      }
+    },
+    {
+      "id": "restroom-east",
+      "name": "East Restrooms",
+      "position": {
+        "x": 32.25,
+        "z": -4.75
+      },
+      "dimensions": {
+        "width": 3.5,
+        "depth": 3.5
+      }
+    }
+  ],
+  "emergencyExits": [
+    {
+      "id": "exit-west",
+      "name": "West Emergency Exit",
+      "floorId": "floor-1",
+      "position": {
+        "x": 0,
+        "z": 0
+      },
+      "direction": "west",
+      "opening": {
+        "wall": "west",
+        "clearWidth": 1.8,
+        "type": "open-perimeter"
+      }
+    },
+    {
+      "id": "exit-east",
+      "name": "East Emergency Exit",
+      "floorId": "floor-1",
+      "position": {
+        "x": 34,
+        "z": 0
+      },
+      "direction": "east",
+      "opening": {
+        "wall": "east",
+        "clearWidth": 1.8,
+        "type": "open-perimeter"
+      }
+    }
+  ]
+}
