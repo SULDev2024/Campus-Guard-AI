@@ -1,0 +1,1031 @@
+{
+  "available": true,
+  "routeId": "3f70a806-ea07-4c49-b58f-ce30d03121ca",
+  "source": "Room 101",
+  "destination": "Room 306",
+  "sourceId": "room-101",
+  "destinationId": "room-306",
+  "preference": "stairs",
+  "nodes": [
+    {
+      "id": "room-101",
+      "floor_id": "floor-1",
+      "coordinates": {
+        "x": 8.25,
+        "y": 0.18,
+        "z": 4.5
+      },
+      "node_type": "classroom",
+      "associated_element_id": "room-101",
+      "label": "Room 101",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "room-101-door",
+      "floor_id": "floor-1",
+      "coordinates": {
+        "x": 8.25,
+        "y": 0.18,
+        "z": 1.5
+      },
+      "node_type": "classroom-door",
+      "associated_element_id": "room-101",
+      "label": "Door 101",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "room-101-corridor-node",
+      "floor_id": "floor-1",
+      "coordinates": {
+        "x": 8.25,
+        "y": 0.18,
+        "z": 1.3
+      },
+      "node_type": "corridor-intersection",
+      "associated_element_id": "room-101",
+      "label": "Corridor outside 101",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "floor-1-corridor-8.25",
+      "floor_id": "floor-1",
+      "coordinates": {
+        "x": 8.25,
+        "y": 0.18,
+        "z": 0.0
+      },
+      "node_type": "corridor-intersection",
+      "associated_element_id": "floor-1-corridor",
+      "label": "Floor 1 corridor",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "floor-1-corridor-3.5",
+      "floor_id": "floor-1",
+      "coordinates": {
+        "x": 3.5,
+        "y": 0.18,
+        "z": 0.0
+      },
+      "node_type": "corridor-intersection",
+      "associated_element_id": "floor-1-corridor",
+      "label": "Floor 1 corridor",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "stair-west-floor-1-entrance",
+      "floor_id": "floor-1",
+      "coordinates": {
+        "x": 2.9,
+        "y": 0.18,
+        "z": 0.0
+      },
+      "node_type": "staircase-entrance",
+      "associated_element_id": "stair-west",
+      "label": "West Staircase",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "stair-west-floor-1-landing",
+      "floor_id": "floor-1",
+      "coordinates": {
+        "x": 1.75,
+        "y": 0.18,
+        "z": 0
+      },
+      "node_type": "staircase-landing",
+      "associated_element_id": "stair-west",
+      "label": "West Staircase",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "stair-west-floor-2-landing",
+      "floor_id": "floor-2",
+      "coordinates": {
+        "x": 1.75,
+        "y": 4.18,
+        "z": 0
+      },
+      "node_type": "staircase-landing",
+      "associated_element_id": "stair-west",
+      "label": "West Staircase",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "stair-west-floor-3-landing",
+      "floor_id": "floor-3",
+      "coordinates": {
+        "x": 1.75,
+        "y": 8.18,
+        "z": 0
+      },
+      "node_type": "staircase-landing",
+      "associated_element_id": "stair-west",
+      "label": "West Staircase",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "stair-west-floor-3-entrance",
+      "floor_id": "floor-3",
+      "coordinates": {
+        "x": 2.9,
+        "y": 8.18,
+        "z": 0.0
+      },
+      "node_type": "staircase-entrance",
+      "associated_element_id": "stair-west",
+      "label": "West Staircase",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "floor-3-corridor-3.5",
+      "floor_id": "floor-3",
+      "coordinates": {
+        "x": 3.5,
+        "y": 8.18,
+        "z": 0.0
+      },
+      "node_type": "corridor-intersection",
+      "associated_element_id": "floor-3-corridor",
+      "label": "Floor 3 corridor",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "floor-3-corridor-8.25",
+      "floor_id": "floor-3",
+      "coordinates": {
+        "x": 8.25,
+        "y": 8.18,
+        "z": 0.0
+      },
+      "node_type": "corridor-intersection",
+      "associated_element_id": "floor-3-corridor",
+      "label": "Floor 3 corridor",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "floor-3-corridor-16.75",
+      "floor_id": "floor-3",
+      "coordinates": {
+        "x": 16.75,
+        "y": 8.18,
+        "z": 0.0
+      },
+      "node_type": "corridor-intersection",
+      "associated_element_id": "floor-3-corridor",
+      "label": "Floor 3 corridor",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "floor-3-corridor-17",
+      "floor_id": "floor-3",
+      "coordinates": {
+        "x": 17,
+        "y": 8.18,
+        "z": 0.0
+      },
+      "node_type": "corridor-intersection",
+      "associated_element_id": "floor-3-corridor",
+      "label": "Floor 3 corridor",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "floor-3-corridor-25.25",
+      "floor_id": "floor-3",
+      "coordinates": {
+        "x": 25.25,
+        "y": 8.18,
+        "z": 0.0
+      },
+      "node_type": "corridor-intersection",
+      "associated_element_id": "floor-3-corridor",
+      "label": "Floor 3 corridor",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "room-306-corridor-node",
+      "floor_id": "floor-3",
+      "coordinates": {
+        "x": 25.25,
+        "y": 8.18,
+        "z": -1.3
+      },
+      "node_type": "corridor-intersection",
+      "associated_element_id": "room-306",
+      "label": "Corridor outside 306",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "room-306-door",
+      "floor_id": "floor-3",
+      "coordinates": {
+        "x": 25.25,
+        "y": 8.18,
+        "z": -1.5
+      },
+      "node_type": "classroom-door",
+      "associated_element_id": "room-306",
+      "label": "Door 306",
+      "enabled": true,
+      "blocked": false
+    },
+    {
+      "id": "room-306",
+      "floor_id": "floor-3",
+      "coordinates": {
+        "x": 25.25,
+        "y": 8.18,
+        "z": -4.5
+      },
+      "node_type": "classroom",
+      "associated_element_id": "room-306",
+      "label": "Room 306",
+      "enabled": true,
+      "blocked": false
+    }
+  ],
+  "coordinates": [
+    {
+      "x": 8.25,
+      "y": 0.18,
+      "z": 4.5
+    },
+    {
+      "x": 8.25,
+      "y": 0.18,
+      "z": 1.5
+    },
+    {
+      "x": 8.25,
+      "y": 0.18,
+      "z": 1.3
+    },
+    {
+      "x": 8.25,
+      "y": 0.18,
+      "z": 0.0
+    },
+    {
+      "x": 3.5,
+      "y": 0.18,
+      "z": 0.0
+    },
+    {
+      "x": 2.9,
+      "y": 0.18,
+      "z": 0.0
+    },
+    {
+      "x": 1.75,
+      "y": 0.18,
+      "z": 0
+    },
+    {
+      "x": 1.75,
+      "y": 4.18,
+      "z": 0
+    },
+    {
+      "x": 1.75,
+      "y": 8.18,
+      "z": 0
+    },
+    {
+      "x": 2.9,
+      "y": 8.18,
+      "z": 0.0
+    },
+    {
+      "x": 3.5,
+      "y": 8.18,
+      "z": 0.0
+    },
+    {
+      "x": 8.25,
+      "y": 8.18,
+      "z": 0.0
+    },
+    {
+      "x": 16.75,
+      "y": 8.18,
+      "z": 0.0
+    },
+    {
+      "x": 17,
+      "y": 8.18,
+      "z": 0.0
+    },
+    {
+      "x": 25.25,
+      "y": 8.18,
+      "z": 0.0
+    },
+    {
+      "x": 25.25,
+      "y": 8.18,
+      "z": -1.3
+    },
+    {
+      "x": 25.25,
+      "y": 8.18,
+      "z": -1.5
+    },
+    {
+      "x": 25.25,
+      "y": 8.18,
+      "z": -4.5
+    }
+  ],
+  "segments": [
+    {
+      "index": 0,
+      "fromNodeId": "room-101",
+      "toNodeId": "room-101-door",
+      "connectionType": "classroom-access",
+      "floorId": "floor-1",
+      "fromFloorId": "floor-1",
+      "toFloorId": "floor-1",
+      "elementId": null,
+      "distanceM": 3.0,
+      "walkingDistanceM": 3.0,
+      "coordinates": [
+        {
+          "x": 8.25,
+          "y": 0.18,
+          "z": 4.5
+        },
+        {
+          "x": 8.25,
+          "y": 0.18,
+          "z": 1.5
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "fromNodeId": "room-101-door",
+      "toNodeId": "room-101-corridor-node",
+      "connectionType": "doorway",
+      "floorId": "floor-1",
+      "fromFloorId": "floor-1",
+      "toFloorId": "floor-1",
+      "elementId": null,
+      "distanceM": 0.2,
+      "walkingDistanceM": 0.2,
+      "coordinates": [
+        {
+          "x": 8.25,
+          "y": 0.18,
+          "z": 1.5
+        },
+        {
+          "x": 8.25,
+          "y": 0.18,
+          "z": 1.3
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "fromNodeId": "room-101-corridor-node",
+      "toNodeId": "floor-1-corridor-8.25",
+      "connectionType": "corridor-connector",
+      "floorId": "floor-1",
+      "fromFloorId": "floor-1",
+      "toFloorId": "floor-1",
+      "elementId": null,
+      "distanceM": 1.3,
+      "walkingDistanceM": 1.3,
+      "coordinates": [
+        {
+          "x": 8.25,
+          "y": 0.18,
+          "z": 1.3
+        },
+        {
+          "x": 8.25,
+          "y": 0.18,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "fromNodeId": "floor-1-corridor-8.25",
+      "toNodeId": "floor-1-corridor-3.5",
+      "connectionType": "corridor",
+      "floorId": "floor-1",
+      "fromFloorId": "floor-1",
+      "toFloorId": "floor-1",
+      "elementId": null,
+      "distanceM": 4.75,
+      "walkingDistanceM": 4.75,
+      "coordinates": [
+        {
+          "x": 8.25,
+          "y": 0.18,
+          "z": 0.0
+        },
+        {
+          "x": 3.5,
+          "y": 0.18,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "fromNodeId": "floor-1-corridor-3.5",
+      "toNodeId": "stair-west-floor-1-entrance",
+      "connectionType": "staircase-approach",
+      "floorId": "floor-1",
+      "fromFloorId": "floor-1",
+      "toFloorId": "floor-1",
+      "elementId": null,
+      "distanceM": 0.6,
+      "walkingDistanceM": 0.6,
+      "coordinates": [
+        {
+          "x": 3.5,
+          "y": 0.18,
+          "z": 0.0
+        },
+        {
+          "x": 2.9,
+          "y": 0.18,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "fromNodeId": "stair-west-floor-1-entrance",
+      "toNodeId": "stair-west-floor-1-landing",
+      "connectionType": "staircase-access",
+      "floorId": "floor-1",
+      "fromFloorId": "floor-1",
+      "toFloorId": "floor-1",
+      "elementId": null,
+      "distanceM": 1.15,
+      "walkingDistanceM": 1.15,
+      "coordinates": [
+        {
+          "x": 2.9,
+          "y": 0.18,
+          "z": 0.0
+        },
+        {
+          "x": 1.75,
+          "y": 0.18,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "fromNodeId": "stair-west-floor-1-landing",
+      "toNodeId": "stair-west-floor-2-landing",
+      "connectionType": "stair-transition",
+      "floorId": null,
+      "fromFloorId": "floor-1",
+      "toFloorId": "floor-2",
+      "elementId": "stair-west",
+      "distanceM": 7.57,
+      "walkingDistanceM": 7.57,
+      "coordinates": [
+        {
+          "x": 1.75,
+          "y": 0.18,
+          "z": 0
+        },
+        {
+          "x": 0.97,
+          "y": 0.47,
+          "z": -1.15
+        },
+        {
+          "x": 0.97,
+          "y": 0.76,
+          "z": -0.93
+        },
+        {
+          "x": 0.97,
+          "y": 1.05,
+          "z": -0.71
+        },
+        {
+          "x": 0.97,
+          "y": 1.34,
+          "z": -0.49
+        },
+        {
+          "x": 0.97,
+          "y": 1.63,
+          "z": -0.27
+        },
+        {
+          "x": 0.97,
+          "y": 1.92,
+          "z": -0.05
+        },
+        {
+          "x": 1.75,
+          "y": 2.18,
+          "z": 0
+        },
+        {
+          "x": 2.53,
+          "y": 2.52,
+          "z": 1.15
+        },
+        {
+          "x": 2.53,
+          "y": 2.81,
+          "z": 0.93
+        },
+        {
+          "x": 2.53,
+          "y": 3.1,
+          "z": 0.71
+        },
+        {
+          "x": 2.53,
+          "y": 3.39,
+          "z": 0.49
+        },
+        {
+          "x": 2.53,
+          "y": 3.68,
+          "z": 0.27
+        },
+        {
+          "x": 2.53,
+          "y": 3.97,
+          "z": 0.05
+        },
+        {
+          "x": 1.75,
+          "y": 4.18,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "fromNodeId": "stair-west-floor-2-landing",
+      "toNodeId": "stair-west-floor-3-landing",
+      "connectionType": "stair-transition",
+      "floorId": null,
+      "fromFloorId": "floor-2",
+      "toFloorId": "floor-3",
+      "elementId": "stair-west",
+      "distanceM": 7.57,
+      "walkingDistanceM": 7.57,
+      "coordinates": [
+        {
+          "x": 1.75,
+          "y": 4.18,
+          "z": 0
+        },
+        {
+          "x": 0.97,
+          "y": 4.47,
+          "z": -1.15
+        },
+        {
+          "x": 0.97,
+          "y": 4.76,
+          "z": -0.93
+        },
+        {
+          "x": 0.97,
+          "y": 5.05,
+          "z": -0.71
+        },
+        {
+          "x": 0.97,
+          "y": 5.34,
+          "z": -0.49
+        },
+        {
+          "x": 0.97,
+          "y": 5.63,
+          "z": -0.27
+        },
+        {
+          "x": 0.97,
+          "y": 5.92,
+          "z": -0.05
+        },
+        {
+          "x": 1.75,
+          "y": 6.18,
+          "z": 0
+        },
+        {
+          "x": 2.53,
+          "y": 6.52,
+          "z": 1.15
+        },
+        {
+          "x": 2.53,
+          "y": 6.81,
+          "z": 0.93
+        },
+        {
+          "x": 2.53,
+          "y": 7.1,
+          "z": 0.71
+        },
+        {
+          "x": 2.53,
+          "y": 7.39,
+          "z": 0.49
+        },
+        {
+          "x": 2.53,
+          "y": 7.68,
+          "z": 0.27
+        },
+        {
+          "x": 2.53,
+          "y": 7.97,
+          "z": 0.05
+        },
+        {
+          "x": 1.75,
+          "y": 8.18,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "fromNodeId": "stair-west-floor-3-landing",
+      "toNodeId": "stair-west-floor-3-entrance",
+      "connectionType": "staircase-access",
+      "floorId": "floor-3",
+      "fromFloorId": "floor-3",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "distanceM": 1.15,
+      "walkingDistanceM": 1.15,
+      "coordinates": [
+        {
+          "x": 1.75,
+          "y": 8.18,
+          "z": 0
+        },
+        {
+          "x": 2.9,
+          "y": 8.18,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "fromNodeId": "stair-west-floor-3-entrance",
+      "toNodeId": "floor-3-corridor-3.5",
+      "connectionType": "staircase-approach",
+      "floorId": "floor-3",
+      "fromFloorId": "floor-3",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "distanceM": 0.6,
+      "walkingDistanceM": 0.6,
+      "coordinates": [
+        {
+          "x": 2.9,
+          "y": 8.18,
+          "z": 0.0
+        },
+        {
+          "x": 3.5,
+          "y": 8.18,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "fromNodeId": "floor-3-corridor-3.5",
+      "toNodeId": "floor-3-corridor-8.25",
+      "connectionType": "corridor",
+      "floorId": "floor-3",
+      "fromFloorId": "floor-3",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "distanceM": 4.75,
+      "walkingDistanceM": 4.75,
+      "coordinates": [
+        {
+          "x": 3.5,
+          "y": 8.18,
+          "z": 0.0
+        },
+        {
+          "x": 8.25,
+          "y": 8.18,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "fromNodeId": "floor-3-corridor-8.25",
+      "toNodeId": "floor-3-corridor-16.75",
+      "connectionType": "corridor",
+      "floorId": "floor-3",
+      "fromFloorId": "floor-3",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "distanceM": 8.5,
+      "walkingDistanceM": 8.5,
+      "coordinates": [
+        {
+          "x": 8.25,
+          "y": 8.18,
+          "z": 0.0
+        },
+        {
+          "x": 16.75,
+          "y": 8.18,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "fromNodeId": "floor-3-corridor-16.75",
+      "toNodeId": "floor-3-corridor-17",
+      "connectionType": "corridor",
+      "floorId": "floor-3",
+      "fromFloorId": "floor-3",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "distanceM": 0.25,
+      "walkingDistanceM": 0.25,
+      "coordinates": [
+        {
+          "x": 16.75,
+          "y": 8.18,
+          "z": 0.0
+        },
+        {
+          "x": 17,
+          "y": 8.18,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "fromNodeId": "floor-3-corridor-17",
+      "toNodeId": "floor-3-corridor-25.25",
+      "connectionType": "corridor",
+      "floorId": "floor-3",
+      "fromFloorId": "floor-3",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "distanceM": 8.25,
+      "walkingDistanceM": 8.25,
+      "coordinates": [
+        {
+          "x": 17,
+          "y": 8.18,
+          "z": 0.0
+        },
+        {
+          "x": 25.25,
+          "y": 8.18,
+          "z": 0.0
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "fromNodeId": "floor-3-corridor-25.25",
+      "toNodeId": "room-306-corridor-node",
+      "connectionType": "corridor-connector",
+      "floorId": "floor-3",
+      "fromFloorId": "floor-3",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "distanceM": 1.3,
+      "walkingDistanceM": 1.3,
+      "coordinates": [
+        {
+          "x": 25.25,
+          "y": 8.18,
+          "z": 0.0
+        },
+        {
+          "x": 25.25,
+          "y": 8.18,
+          "z": -1.3
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "fromNodeId": "room-306-corridor-node",
+      "toNodeId": "room-306-door",
+      "connectionType": "doorway",
+      "floorId": "floor-3",
+      "fromFloorId": "floor-3",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "distanceM": 0.2,
+      "walkingDistanceM": 0.2,
+      "coordinates": [
+        {
+          "x": 25.25,
+          "y": 8.18,
+          "z": -1.3
+        },
+        {
+          "x": 25.25,
+          "y": 8.18,
+          "z": -1.5
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "fromNodeId": "room-306-door",
+      "toNodeId": "room-306",
+      "connectionType": "classroom-access",
+      "floorId": "floor-3",
+      "fromFloorId": "floor-3",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "distanceM": 3.0,
+      "walkingDistanceM": 3.0,
+      "coordinates": [
+        {
+          "x": 25.25,
+          "y": 8.18,
+          "z": -1.5
+        },
+        {
+          "x": 25.25,
+          "y": 8.18,
+          "z": -4.5
+        }
+      ]
+    }
+  ],
+  "floorTransitions": [
+    {
+      "fromFloor": "floor-1",
+      "toFloor": "floor-2",
+      "connectionType": "stairs",
+      "elementId": "stair-west",
+      "name": "West Staircase"
+    },
+    {
+      "fromFloor": "floor-2",
+      "toFloor": "floor-3",
+      "connectionType": "stairs",
+      "elementId": "stair-west",
+      "name": "West Staircase"
+    }
+  ],
+  "floorsInvolved": [
+    "floor-1",
+    "floor-2",
+    "floor-3"
+  ],
+  "totalDistanceM": 54.15,
+  "totalWalkingDistanceM": 54.15,
+  "estimatedTravelTimeSeconds": 52,
+  "connectionsUsed": [
+    "classroom-access",
+    "doorway",
+    "corridor-connector",
+    "corridor",
+    "staircase-approach",
+    "staircase-access",
+    "stair-transition"
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "instruction": "Leave Room 101 through its open classroom door.",
+      "floorId": "floor-1",
+      "fromNodeId": "room-101",
+      "toNodeId": "room-101-corridor-node",
+      "toFloorId": "floor-1",
+      "elementId": null,
+      "connectionType": "classroom-access",
+      "distanceM": 3.2,
+      "segmentIndex": 0,
+      "segmentIndices": [
+        0,
+        1
+      ]
+    },
+    {
+      "index": 1,
+      "instruction": "Follow the main corridor on Floor 1 to West Staircase.",
+      "floorId": "floor-1",
+      "fromNodeId": "room-101-corridor-node",
+      "toNodeId": "stair-west-floor-1-landing",
+      "toFloorId": "floor-1",
+      "elementId": null,
+      "connectionType": "corridor-connector",
+      "distanceM": 7.8,
+      "segmentIndex": 2,
+      "segmentIndices": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "index": 2,
+      "instruction": "Take West Staircase from Floor 1 to Floor 2.",
+      "floorId": "floor-1",
+      "fromNodeId": "stair-west-floor-1-landing",
+      "toNodeId": "stair-west-floor-2-landing",
+      "toFloorId": "floor-2",
+      "elementId": "stair-west",
+      "connectionType": "stair-transition",
+      "distanceM": 7.57,
+      "segmentIndex": 6,
+      "segmentIndices": [
+        6
+      ]
+    },
+    {
+      "index": 3,
+      "instruction": "Take West Staircase from Floor 2 to Floor 3.",
+      "floorId": "floor-2",
+      "fromNodeId": "stair-west-floor-2-landing",
+      "toNodeId": "stair-west-floor-3-landing",
+      "toFloorId": "floor-3",
+      "elementId": "stair-west",
+      "connectionType": "stair-transition",
+      "distanceM": 7.57,
+      "segmentIndex": 7,
+      "segmentIndices": [
+        7
+      ]
+    },
+    {
+      "index": 4,
+      "instruction": "Follow the main corridor east on Floor 3.",
+      "floorId": "floor-3",
+      "fromNodeId": "stair-west-floor-3-landing",
+      "toNodeId": "room-306-corridor-node",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "connectionType": "staircase-access",
+      "distanceM": 24.8,
+      "segmentIndex": 8,
+      "segmentIndices": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "index": 5,
+      "instruction": "Enter Room 306 through its classroom door.",
+      "floorId": "floor-3",
+      "fromNodeId": "room-306-corridor-node",
+      "toNodeId": "room-306",
+      "toFloorId": "floor-3",
+      "elementId": null,
+      "connectionType": "doorway",
+      "distanceM": 3.2,
+      "segmentIndex": 15,
+      "segmentIndices": [
+        15,
+        16
+      ]
+    }
+  ]
+}

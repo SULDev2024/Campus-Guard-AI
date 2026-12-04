@@ -1,0 +1,17 @@
+flowchart TD
+ Hazard[Incident or administrator simulation override] --> Areas[Map affected areas to graph edges]
+ Areas --> Policy[Exclude unavailable, high-risk and ineligible edges]
+ Policy --> Pause{Shaking or assessment pauses guidance?}
+ Pause -->|Yes| Clear[Remove guidance and show policy state]
+ Pause -->|No| Route[Weighted Dijkstra to eligible exits]
+ Route --> Eligible{Eligible route remains?}
+ Eligible -->|Yes| Visual[Versioned route and 3D visualization]
+ Eligible -->|No| NoRoute[Explicit no-route or assistance-required state]
+ NoRoute --> Assistance[Local simulated assistance request]
+ Visual --> Monitor[Continuous hazard and session monitoring]
+ NoRoute --> Monitor
+ Clear --> Monitor
+ Monitor --> Changed{Relevant conditions changed?}
+ Changed -->|Yes| Invalidate[Invalidate old route before replacement]
+ Invalidate --> Areas
+ Changed -->|No| Monitor

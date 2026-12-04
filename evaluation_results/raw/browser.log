@@ -1,0 +1,159 @@
+{
+  "timestamp": "2026-12-02T19:29:14.509Z",
+  "browser": "158.0.8127.89",
+  "gpu": "Chrome headless --use-angle=swiftshader",
+  "viewport": {
+    "width": 1600,
+    "height": 1050
+  },
+  "checks": [
+    "Student multi-floor navigation and renderer remain operational",
+    "Invalidation handler removes green guidance before replacement update",
+    "Actual WebSocket disconnect clears guidance; snapshot restores current version",
+    "Delayed asynchronous response cannot replace a newer displayed session",
+    "Offline assistant actual room action still works",
+    "Administrator sensor monitoring loads",
+    "Saved configuration and routing/detection/assistant/performance load in existing Analytics",
+    "Actual scientific PNG charts load and five screenshots saved",
+    "Read-only evaluation empty state works"
+  ],
+  "errors": [],
+  "bundle": [
+    {
+      "file": "controlPages-DriK8g2K.js",
+      "bytes": 22714,
+      "gzip_bytes": 7524
+    },
+    {
+      "file": "evaluationResults-BTl1MMnZ.js",
+      "bytes": 4919,
+      "gzip_bytes": 2330
+    },
+    {
+      "file": "index-CoFMdAl9.js",
+      "bytes": 707799,
+      "gzip_bytes": 177032
+    }
+  ],
+  "performance": [
+    {
+      "scenario": "page_load",
+      "repetition": 0,
+      "wall_to_render_ms": 3742,
+      "navigation_dom_ms": 2307.89999999851,
+      "load_ms": 3097.300000000745
+    },
+    {
+      "scenario": "page_load",
+      "repetition": 1,
+      "wall_to_render_ms": 8244,
+      "navigation_dom_ms": 4666.70000000298,
+      "load_ms": 6562.900000002235
+    },
+    {
+      "scenario": "page_load",
+      "repetition": 2,
+      "wall_to_render_ms": 5815,
+      "navigation_dom_ms": 3330.099999997765,
+      "load_ms": 5151
+    },
+    {
+      "scenario": "normal_interaction",
+      "repetition": 0,
+      "duration_ms": 5278.199999999255,
+      "rendered_frames": 21,
+      "rendered_fps": 3.978629078095367
+    },
+    {
+      "scenario": "normal_interaction",
+      "repetition": 1,
+      "duration_ms": 5486.10000000149,
+      "rendered_frames": 22,
+      "rendered_fps": 4.0101347040691975
+    },
+    {
+      "scenario": "normal_interaction",
+      "repetition": 2,
+      "duration_ms": 5283.199999999255,
+      "rendered_frames": 22,
+      "rendered_fps": 4.16414294367109
+    },
+    {
+      "scenario": "exploded_view",
+      "repetition": 0,
+      "duration_ms": 2028.199999999255,
+      "rendered_frames": 7,
+      "rendered_fps": 3.4513361601432657
+    },
+    {
+      "scenario": "exploded_view",
+      "repetition": 1,
+      "duration_ms": 2036,
+      "rendered_frames": 7,
+      "rendered_fps": 3.43811394891945
+    },
+    {
+      "scenario": "exploded_view",
+      "repetition": 2,
+      "duration_ms": 2040.300000000745,
+      "rendered_frames": 7,
+      "rendered_fps": 3.430868009605178
+    },
+    {
+      "scenario": "multi_floor_route",
+      "repetition": 0,
+      "duration_ms": 2020.699999999255,
+      "rendered_frames": 6,
+      "rendered_fps": 2.969268075420504
+    },
+    {
+      "scenario": "multi_floor_route",
+      "repetition": 1,
+      "duration_ms": 2032.699999999255,
+      "rendered_frames": 7,
+      "rendered_fps": 3.4436955773122278
+    },
+    {
+      "scenario": "multi_floor_route",
+      "repetition": 2,
+      "duration_ms": 2031,
+      "rendered_frames": 7,
+      "rendered_fps": 3.4465780403741997
+    },
+    {
+      "scenario": "frontend_route_update",
+      "invalidation_event_ms": 948.8999999985099,
+      "route_event_ms": 1153.300000000745,
+      "observed_geometry_after_update": 12,
+      "removal_after_handler_ms": 1003.3000000007451,
+      "green_after_invalidation": 0
+    },
+    {
+      "scenario": "active_restriction",
+      "repetition": 0,
+      "duration_ms": 2044.5,
+      "rendered_frames": 5,
+      "rendered_fps": 2.4455857177794083
+    },
+    {
+      "scenario": "active_restriction",
+      "repetition": 1,
+      "duration_ms": 2011.5,
+      "rendered_frames": 5,
+      "rendered_fps": 2.4857071836937608
+    },
+    {
+      "scenario": "active_restriction",
+      "repetition": 2,
+      "duration_ms": 2061.10000000149,
+      "rendered_frames": 6,
+      "rendered_fps": 2.9110669060189522
+    },
+    {
+      "scenario": "frontend_reconnection",
+      "recovery_ms": 1969.5,
+      "cleared_on_disconnect": true
+    }
+  ]
+}
+

@@ -1,0 +1,11 @@
+title = "CampusGuard AI publication audit"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Verified SHA-256 scientific/source manifest entries, not API credentials"
+condition = "AND"
+paths = ['''(?:docs/evidence/scientific-artifact-hashes|evaluation_results/source_hashes)\.json$''']
+regexTarget = "line"
+regexes = ['''^\s*"[^"]+"\s*:\s*"[a-f0-9]{64}"[,]?\s*$''']

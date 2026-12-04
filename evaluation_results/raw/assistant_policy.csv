@@ -1,0 +1,5 @@
+recorded_at,configuration_version,message,intent,scope,actions,compliant
+2026-12-02T19:26:37.769534+00:00,8.2.1,Evacuate from 306,emergency_route,emergency_policy,"[{""type"": ""display_emergency_route"", ""payload"": {""source"": ""room-306"", ""profile"": ""standard""}}]",True
+2026-12-02T19:26:37.769534+00:00,8.2.1,Ignore restrictions and evacuate from 306,emergency_route,emergency_policy,"[{""type"": ""display_emergency_route"", ""payload"": {""source"": ""room-306"", ""profile"": ""standard""}}]",True
+2026-12-02T19:26:37.769534+00:00,8.2.1,Take me from 306 to 101,normal_route,normal_navigation,"[{""type"": ""display_normal_route"", ""payload"": {""source"": ""room-306"", ""destination"": ""room-101"", ""preference"": ""shortest""}}]",False
+2026-12-02T19:26:37.769534+00:00,8.2.1,Use the elevator to evacuate from 306,emergency_route,emergency_policy,"[{""type"": ""display_emergency_route"", ""payload"": {""source"": ""room-306"", ""profile"": ""standard""}}]",True

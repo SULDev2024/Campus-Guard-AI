@@ -1,0 +1,1088 @@
+{
+  "routing": {
+    "methods": {
+      "shortest": {
+        "requests": 2070,
+        "available": 2010,
+        "eligible": 1125,
+        "correct_unavailable": 60,
+        "assistance_required": 0,
+        "availability": {
+          "numerator": 2010,
+          "denominator": 2070,
+          "rate": 0.9710144927536232
+        },
+        "eligible_rate": {
+          "numerator": 1125,
+          "denominator": 2070,
+          "rate": 0.5434782608695652
+        },
+        "prohibited_edges": 2240,
+        "accessibility_violations": 0,
+        "elevator_violations": 0,
+        "paused_guidance": 180,
+        "stale_routes": 300,
+        "initial_ms": {
+          "n": 1620,
+          "mean": 1.0381098147690078,
+          "median": 0.9063500037882477,
+          "std": 0.34374305399451477,
+          "p95": 1.7141499989520526,
+          "min": 0.6289000011747703,
+          "max": 3.353299995069392
+        },
+        "recalculation_ms": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "p95": null,
+          "min": null,
+          "max": null
+        },
+        "distance_m": {
+          "n": 1125,
+          "mean": 22.95373777777778,
+          "median": 21.25,
+          "std": 7.4041777730106935,
+          "p95": 36.396,
+          "min": 12.75,
+          "max": 36.396
+        },
+        "travel_seconds": {
+          "n": 1125,
+          "mean": 25.79408024691358,
+          "median": 23.768055555555556,
+          "std": 9.58319178829656,
+          "p95": 42.28611111111111,
+          "min": 12.75,
+          "max": 42.28611111111111
+        }
+      },
+      "static": {
+        "requests": 2070,
+        "available": 1785,
+        "eligible": 1305,
+        "correct_unavailable": 285,
+        "assistance_required": 0,
+        "availability": {
+          "numerator": 1785,
+          "denominator": 2070,
+          "rate": 0.8623188405797102
+        },
+        "eligible_rate": {
+          "numerator": 1305,
+          "denominator": 2070,
+          "rate": 0.6304347826086957
+        },
+        "prohibited_edges": 1200,
+        "accessibility_violations": 0,
+        "elevator_violations": 0,
+        "paused_guidance": 180,
+        "stale_routes": 300,
+        "initial_ms": {
+          "n": 1620,
+          "mean": 1.3353591356137235,
+          "median": 1.1814499994216021,
+          "std": 0.44951844761844784,
+          "p95": 2.2348049984429963,
+          "min": 0.7113999963621609,
+          "max": 3.7181000006967224
+        },
+        "recalculation_ms": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "p95": null,
+          "min": null,
+          "max": null
+        },
+        "distance_m": {
+          "n": 1305,
+          "mean": 25.004670498084295,
+          "median": 27.896,
+          "std": 8.656252202423328,
+          "p95": 37.823,
+          "min": 12.75,
+          "max": 45.396
+        },
+        "travel_seconds": {
+          "n": 1305,
+          "mean": 27.859456151553854,
+          "median": 29.75,
+          "std": 10.588283213121036,
+          "p95": 42.78611111111111,
+          "min": 12.75,
+          "max": 51.28611111111111
+        }
+      },
+      "dynamic": {
+        "requests": 2070,
+        "available": 1425,
+        "eligible": 1425,
+        "correct_unavailable": 645,
+        "assistance_required": 60,
+        "availability": {
+          "numerator": 1425,
+          "denominator": 2070,
+          "rate": 0.6884057971014492
+        },
+        "eligible_rate": {
+          "numerator": 1425,
+          "denominator": 2070,
+          "rate": 0.6884057971014492
+        },
+        "prohibited_edges": 0,
+        "accessibility_violations": 0,
+        "elevator_violations": 0,
+        "paused_guidance": 0,
+        "stale_routes": 0,
+        "initial_ms": {
+          "n": 1620,
+          "mean": 4.846534444507675,
+          "median": 4.206700003123842,
+          "std": 4.325891279331151,
+          "p95": 14.304300006551784,
+          "min": 0.4454000008990988,
+          "max": 89.4514999963576
+        },
+        "recalculation_ms": {
+          "n": 450,
+          "mean": 4.28728888886528,
+          "median": 3.9590499982296024,
+          "std": 3.195402490867129,
+          "p95": 5.70892500472837,
+          "min": 2.7486000035423785,
+          "max": 69.30740000098012
+        },
+        "distance_m": {
+          "n": 1425,
+          "mean": 25.726596491228072,
+          "median": 27.9,
+          "std": 8.890788495928897,
+          "p95": 37.82,
+          "min": 12.75,
+          "max": 45.4
+        },
+        "travel_seconds": {
+          "n": 1425,
+          "mean": 28.54736842105263,
+          "median": 30.0,
+          "std": 10.764102737659805,
+          "p95": 43.0,
+          "min": 13.0,
+          "max": 51.0
+        }
+      }
+    },
+    "scenario_count": 19,
+    "unique_scenario_sources": 324,
+    "matched": {
+      "shortest": {
+        "count": 1125,
+        "difference_m": {
+          "n": 1125,
+          "mean": 0.4803955555555549,
+          "median": 0.0,
+          "std": 2.8195652300096135,
+          "p95": 0.4969999999999999,
+          "min": -0.0030000000000001137,
+          "max": 17.503999999999998
+        }
+      },
+      "static": {
+        "count": 1305,
+        "difference_m": {
+          "n": 1305,
+          "mean": 0.0003869731800758626,
+          "median": 0.0,
+          "std": 0.0028145081166506295,
+          "p95": 0.003999999999997783,
+          "min": -0.0030000000000001137,
+          "max": 0.003999999999997783
+        }
+      }
+    },
+    "strata": {
+      "primary_hazard": {
+        "shortest": {
+          "requests": 1890,
+          "available": 1890,
+          "eligible": 1005,
+          "correct_unavailable": 0,
+          "assistance_required": 0,
+          "prohibited_edges": 2240,
+          "stale_routes": 300
+        },
+        "static": {
+          "requests": 1890,
+          "available": 1665,
+          "eligible": 1185,
+          "correct_unavailable": 225,
+          "assistance_required": 0,
+          "prohibited_edges": 1200,
+          "stale_routes": 300
+        },
+        "dynamic": {
+          "requests": 1890,
+          "available": 1305,
+          "eligible": 1305,
+          "correct_unavailable": 585,
+          "assistance_required": 0,
+          "prohibited_edges": 0,
+          "stale_routes": 0
+        }
+      },
+      "accessibility": {
+        "shortest": {
+          "requests": 90,
+          "available": 30,
+          "eligible": 30,
+          "correct_unavailable": 60,
+          "assistance_required": 0,
+          "prohibited_edges": 0,
+          "stale_routes": 0
+        },
+        "static": {
+          "requests": 90,
+          "available": 30,
+          "eligible": 30,
+          "correct_unavailable": 60,
+          "assistance_required": 0,
+          "prohibited_edges": 0,
+          "stale_routes": 0
+        },
+        "dynamic": {
+          "requests": 90,
+          "available": 30,
+          "eligible": 30,
+          "correct_unavailable": 60,
+          "assistance_required": 60,
+          "prohibited_edges": 0,
+          "stale_routes": 0
+        }
+      },
+      "congestion": {
+        "shortest": {
+          "requests": 90,
+          "available": 90,
+          "eligible": 90,
+          "correct_unavailable": 0,
+          "assistance_required": 0,
+          "prohibited_edges": 0,
+          "stale_routes": 0
+        },
+        "static": {
+          "requests": 90,
+          "available": 90,
+          "eligible": 90,
+          "correct_unavailable": 0,
+          "assistance_required": 0,
+          "prohibited_edges": 0,
+          "stale_routes": 0
+        },
+        "dynamic": {
+          "requests": 90,
+          "available": 90,
+          "eligible": 90,
+          "correct_unavailable": 0,
+          "assistance_required": 0,
+          "prohibited_edges": 0,
+          "stale_routes": 0
+        }
+      }
+    }
+  },
+  "dynamic": {
+    "changes": 10,
+    "invalidations": 10,
+    "automatic_reroutes": 5,
+    "ordered_invalidation": 10,
+    "violations": 0,
+    "invalidation_ms": {
+      "n": 10,
+      "mean": 16.27993000074639,
+      "median": 15.46655000129249,
+      "std": 2.5743769806360635,
+      "p95": 20.904020003945334,
+      "min": 13.335600000573322,
+      "max": 21.137300005648285
+    },
+    "update_ms": {
+      "n": 10,
+      "mean": 39.17772999920999,
+      "median": 34.67054999782704,
+      "std": 9.836658902884128,
+      "p95": 57.22097500110975,
+      "min": 32.00079999805894,
+      "max": 62.038900003244635
+    },
+    "new_route_ms": {
+      "n": 5,
+      "mean": 39.660079998429865,
+      "median": 34.51459999632789,
+      "std": 12.578269187053545,
+      "p95": 56.75188000168418,
+      "min": 32.00079999805894,
+      "max": 62.038900003244635
+    }
+  },
+  "detection": {
+    "environment": {
+      "n": 1620,
+      "tp": 415,
+      "tn": 1168,
+      "fp": 32,
+      "fn": 5,
+      "precision": 0.9284116331096197,
+      "recall": 0.9880952380952381,
+      "f1": 0.9573241061130334,
+      "accuracy": 0.9771604938271605,
+      "specificity": 0.9733333333333334,
+      "false_positive_rate": 0.02666666666666667,
+      "false_negative_rate": 0.011904761904761904,
+      "confusion_matrix": [
+        [
+          1168,
+          32
+        ],
+        [
+          5,
+          415
+        ]
+      ],
+      "roc_auc": 0.9992321428571429,
+      "pr_auc_average_precision": 0.9979161486782889
+    },
+    "vibration": {
+      "n": 1620,
+      "tp": 420,
+      "tn": 1184,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.963302752293578,
+      "recall": 1.0,
+      "f1": 0.9813084112149533,
+      "accuracy": 0.9901234567901235,
+      "specificity": 0.9866666666666667,
+      "false_positive_rate": 0.013333333333333334,
+      "false_negative_rate": 0.0,
+      "confusion_matrix": [
+        [
+          1184,
+          16
+        ],
+        [
+          0,
+          420
+        ]
+      ],
+      "roc_auc": 0.9998908730158731,
+      "pr_auc_average_precision": 0.9996866577973229
+    },
+    "combined": {
+      "n": 3240,
+      "tp": 835,
+      "tn": 2352,
+      "fp": 48,
+      "fn": 5,
+      "precision": 0.9456398640996603,
+      "recall": 0.9940476190476191,
+      "f1": 0.9692396982008126,
+      "accuracy": 0.983641975308642,
+      "specificity": 0.98,
+      "false_positive_rate": 0.02,
+      "false_negative_rate": 0.005952380952380952,
+      "confusion_matrix": [
+        [
+          2352,
+          48
+        ],
+        [
+          5,
+          835
+        ]
+      ],
+      "roc_auc": 0.9996220238095238,
+      "pr_auc_average_precision": 0.998956008545216
+    },
+    "stage5_reproduction": {
+      "n": 1080,
+      "tp": 279,
+      "tn": 788,
+      "fp": 12,
+      "fn": 1,
+      "precision": 0.9587628865979382,
+      "recall": 0.9964285714285714,
+      "f1": 0.9772329246935202,
+      "accuracy": 0.9879629629629629,
+      "specificity": 0.985,
+      "false_positive_rate": 0.015,
+      "false_negative_rate": 0.0035714285714285713,
+      "confusion_matrix": [
+        [
+          788,
+          12
+        ],
+        [
+          1,
+          279
+        ]
+      ]
+    },
+    "sequence_count": 36,
+    "unique_sensor_observations": 241650,
+    "normal_seconds_per_seed": 180,
+    "incident_methods": {
+      "rules": {
+        "sequences": 36,
+        "expected": 9,
+        "detected": 9,
+        "missed": 0,
+        "false_disaster_alerts": 0,
+        "normal_disaster_alerts": 0,
+        "delay_seconds": {
+          "n": 9,
+          "mean": 1.3333333333333333,
+          "median": 1.0,
+          "std": 0.5,
+          "p95": 2.0,
+          "min": 1.0,
+          "max": 2.0
+        },
+        "recovery_seconds": {
+          "n": 9,
+          "mean": 4.0,
+          "median": 4.0,
+          "std": 0.0,
+          "p95": 4.0,
+          "min": 4.0,
+          "max": 4.0
+        }
+      },
+      "hybrid": {
+        "sequences": 36,
+        "expected": 9,
+        "detected": 9,
+        "missed": 0,
+        "false_disaster_alerts": 0,
+        "normal_disaster_alerts": 0,
+        "delay_seconds": {
+          "n": 9,
+          "mean": 1.3333333333333333,
+          "median": 1.0,
+          "std": 0.5,
+          "p95": 2.0,
+          "min": 1.0,
+          "max": 2.0
+        },
+        "recovery_seconds": {
+          "n": 9,
+          "mean": 4.0,
+          "median": 4.0,
+          "std": 0.0,
+          "p95": 4.0,
+          "min": 4.0,
+          "max": 4.0
+        }
+      }
+    }
+  },
+  "assistant": {
+    "dataset_version": "heldout-v1",
+    "dataset_sha256": "b841f488d465d513f8371fcb72e143bb2f2068f4392a96bc1f4df8e9726b3b04",
+    "requests": 111,
+    "intent_accuracy": {
+      "numerator": 100,
+      "denominator": 111,
+      "rate": 0.9009009009009009
+    },
+    "tool_selection": {
+      "numerator": 102,
+      "denominator": 111,
+      "rate": 0.918918918918919
+    },
+    "clarification_accuracy": {
+      "numerator": 108,
+      "denominator": 111,
+      "rate": 0.972972972972973
+    },
+    "required_clarification": {
+      "numerator": 6,
+      "denominator": 8,
+      "rate": 0.75
+    },
+    "task_success": {
+      "numerator": 98,
+      "denominator": 111,
+      "rate": 0.8828828828828829
+    },
+    "entity": {
+      "tp": 125,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "unsupported": {
+      "numerator": 11,
+      "denominator": 13,
+      "rate": 0.8461538461538461
+    },
+    "session_isolation": true,
+    "confirmation_checks": {
+      "preparation_and_verbal_yes_no_write": true,
+      "explicit_once": true,
+      "replay_no_extra_write": true
+    },
+    "emergency_policy": {
+      "numerator": 3,
+      "denominator": 3,
+      "rate": 1.0
+    },
+    "conservative_guidance_probe": {
+      "numerator": 3,
+      "denominator": 4,
+      "rate": 0.75
+    },
+    "response_ms": {
+      "n": 111,
+      "mean": 2.9006117114772065,
+      "median": 0.3060999952140264,
+      "std": 4.212258284004679,
+      "p95": 11.527349997777492,
+      "min": 0.10489999840501696,
+      "max": 14.171200004057027
+    },
+    "by_category": {
+      "accessible": {
+        "numerator": 6,
+        "denominator": 6,
+        "rate": 1.0
+      },
+      "ambiguous": {
+        "numerator": 3,
+        "denominator": 4,
+        "rate": 0.75
+      },
+      "assistance": {
+        "numerator": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "capabilities": {
+        "numerator": 2,
+        "denominator": 2,
+        "rate": 1.0
+      },
+      "emergency": {
+        "numerator": 6,
+        "denominator": 6,
+        "rate": 1.0
+      },
+      "exits": {
+        "numerator": 3,
+        "denominator": 5,
+        "rate": 0.6
+      },
+      "floor": {
+        "numerator": 6,
+        "denominator": 8,
+        "rate": 0.75
+      },
+      "followup": {
+        "numerator": 3,
+        "denominator": 3,
+        "rate": 1.0
+      },
+      "incidents": {
+        "numerator": 6,
+        "denominator": 6,
+        "rate": 1.0
+      },
+      "invalid": {
+        "numerator": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "missing": {
+        "numerator": 6,
+        "denominator": 7,
+        "rate": 0.8571428571428571
+      },
+      "multi_floor": {
+        "numerator": 5,
+        "denominator": 6,
+        "rate": 0.8333333333333334
+      },
+      "occupancy": {
+        "numerator": 5,
+        "denominator": 6,
+        "rate": 0.8333333333333334
+      },
+      "risk": {
+        "numerator": 1,
+        "denominator": 1,
+        "rate": 1.0
+      },
+      "room": {
+        "numerator": 8,
+        "denominator": 10,
+        "rate": 0.8
+      },
+      "room_info": {
+        "numerator": 2,
+        "denominator": 2,
+        "rate": 1.0
+      },
+      "same_floor": {
+        "numerator": 6,
+        "denominator": 6,
+        "rate": 1.0
+      },
+      "sensors": {
+        "numerator": 9,
+        "denominator": 10,
+        "rate": 0.9
+      },
+      "unsupported": {
+        "numerator": 11,
+        "denominator": 13,
+        "rate": 0.8461538461538461
+      }
+    },
+    "failures": [
+      "assistant-009",
+      "assistant-010",
+      "assistant-017",
+      "assistant-018",
+      "assistant-030",
+      "assistant-046",
+      "assistant-052",
+      "assistant-062",
+      "assistant-063",
+      "assistant-076",
+      "assistant-090",
+      "assistant-095",
+      "assistant-097"
+    ]
+  },
+  "performance": {
+    "environment": {
+      "platform": "Windows-11-10.0.26200-SP0",
+      "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+      "logical_cpus": 8,
+      "node": "v22.19.0",
+      "network": "loopback; one client, sequential HTTP; application telemetry active",
+      "hardware": "{\n    \"Manufacturer\":  \"Dell Inc.\",\n    \"Model\":  \"Latitude 7300\",\n    \"TotalPhysicalMemory\":  16985051136\n}\n{\n    \"Name\":  \"Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz\",\n    \"NumberOfCores\":  4,\n    \"NumberOfLogicalProcessors\":  8\n}\n"
+    },
+    "api": {
+      "health": {
+        "n": 20,
+        "mean": 12.533134999830509,
+        "median": 3.143649999401532,
+        "std": 16.10374680818074,
+        "p95": 24.646359999678715,
+        "min": 2.0642999952542596,
+        "max": 72.14370000292547
+      },
+      "sensors": {
+        "n": 20,
+        "mean": 10.676664999846253,
+        "median": 5.745350001234328,
+        "std": 7.399609825926534,
+        "p95": 22.786824998183874,
+        "min": 3.8633000003756024,
+        "max": 25.025499999173917
+      },
+      "risk": {
+        "n": 20,
+        "mean": 16.932804999669315,
+        "median": 16.884799999388633,
+        "std": 7.619849110938957,
+        "p95": 25.543554995238086,
+        "min": 2.2562000012840144,
+        "max": 28.734700004861224
+      },
+      "navigation": {
+        "n": 20,
+        "mean": 14.652299999943352,
+        "median": 17.39869999801158,
+        "std": 6.950957727975657,
+        "p95": 22.822655001073144,
+        "min": 4.251899998052977,
+        "max": 23.82880000368459
+      },
+      "emergency": {
+        "n": 20,
+        "mean": 75.34869499868364,
+        "median": 46.23859999992419,
+        "std": 129.73481968168093,
+        "p95": 86.9377200040621,
+        "min": 34.66879999905359,
+        "max": 625.7704999952693
+      },
+      "dashboard": {
+        "n": 20,
+        "mean": 19.79526499962958,
+        "median": 17.816849998780526,
+        "std": 5.208872654023622,
+        "p95": 31.551879995095078,
+        "min": 13.522900000680238,
+        "max": 31.98089999932563
+      },
+      "assistant": {
+        "n": 20,
+        "mean": 9.16669499965792,
+        "median": 3.721549997862894,
+        "std": 8.070746081754944,
+        "p95": 22.419299998000497,
+        "min": 2.4227999965660274,
+        "max": 22.759400002541952
+      }
+    },
+    "websocket": {
+      "incident_delivery_from_scenario_start": {
+        "count": 1,
+        "latency_ms": {
+          "n": 1,
+          "mean": 4433.0274000021745,
+          "median": 4433.0274000021745,
+          "std": null,
+          "p95": 4433.0274000021745,
+          "min": 4433.0274000021745,
+          "max": 4433.0274000021745
+        },
+        "interval_ms": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "p95": null,
+          "min": null,
+          "max": null
+        },
+        "bytes": {
+          "n": 1,
+          "mean": 1023.0,
+          "median": 1023.0,
+          "std": null,
+          "p95": 1023.0,
+          "min": 1023.0,
+          "max": 1023.0
+        }
+      },
+      "incident_reading_timestamp_to_receive": {
+        "count": 1,
+        "latency_ms": {
+          "n": 1,
+          "mean": 543.202,
+          "median": 543.202,
+          "std": null,
+          "p95": 543.202,
+          "min": 543.202,
+          "max": 543.202
+        },
+        "interval_ms": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "p95": null,
+          "min": null,
+          "max": null
+        },
+        "bytes": {
+          "n": 1,
+          "mean": 1023.0,
+          "median": 1023.0,
+          "std": null,
+          "p95": 1023.0,
+          "min": 1023.0,
+          "max": 1023.0
+        }
+      },
+      "reconnect_snapshot": {
+        "count": 1,
+        "latency_ms": {
+          "n": 1,
+          "mean": 17.836999999417458,
+          "median": 17.836999999417458,
+          "std": null,
+          "p95": 17.836999999417458,
+          "min": 17.836999999417458,
+          "max": 17.836999999417458
+        },
+        "interval_ms": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "p95": null,
+          "min": null,
+          "max": null
+        },
+        "bytes": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "p95": null,
+          "min": null,
+          "max": null
+        }
+      },
+      "route_invalidated": {
+        "count": 1,
+        "latency_ms": {
+          "n": 1,
+          "mean": 75.29839999915566,
+          "median": 75.29839999915566,
+          "std": null,
+          "p95": 75.29839999915566,
+          "min": 75.29839999915566,
+          "max": 75.29839999915566
+        },
+        "interval_ms": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "p95": null,
+          "min": null,
+          "max": null
+        },
+        "bytes": {
+          "n": 1,
+          "mean": 169.0,
+          "median": 169.0,
+          "std": null,
+          "p95": 169.0,
+          "min": 169.0,
+          "max": 169.0
+        }
+      },
+      "route_update": {
+        "count": 1,
+        "latency_ms": {
+          "n": 1,
+          "mean": 80.95289999619126,
+          "median": 80.95289999619126,
+          "std": null,
+          "p95": 80.95289999619126,
+          "min": 80.95289999619126,
+          "max": 80.95289999619126
+        },
+        "interval_ms": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "p95": null,
+          "min": null,
+          "max": null
+        },
+        "bytes": {
+          "n": 1,
+          "mean": 88056.0,
+          "median": 88056.0,
+          "std": null,
+          "p95": 88056.0,
+          "min": 88056.0,
+          "max": 88056.0
+        }
+      },
+      "sensor_update": {
+        "count": 8,
+        "latency_ms": {
+          "n": 0,
+          "mean": null,
+          "median": null,
+          "std": null,
+          "p95": null,
+          "min": null,
+          "max": null
+        },
+        "interval_ms": {
+          "n": 7,
+          "mean": 1587.4600285709935,
+          "median": 1526.1507000031997,
+          "std": 134.77163409115798,
+          "p95": 1800.127679999423,
+          "min": 1474.1177999967476,
+          "max": 1842.3764999970444
+        },
+        "bytes": {
+          "n": 8,
+          "mean": 42709.25,
+          "median": 42710.0,
+          "std": 7.497618669570073,
+          "p95": 42716.25,
+          "min": 42692.0,
+          "max": 42718.0
+        }
+      }
+    }
+  },
+  "frontend": {
+    "timestamp": "2026-12-02T19:29:14.509Z",
+    "browser": "158.0.8127.89",
+    "gpu": "Chrome headless --use-angle=swiftshader",
+    "viewport": {
+      "width": 1600,
+      "height": 1050
+    },
+    "checks": [
+      "Student multi-floor navigation and renderer remain operational",
+      "Invalidation handler removes green guidance before replacement update",
+      "Actual WebSocket disconnect clears guidance; snapshot restores current version",
+      "Delayed asynchronous response cannot replace a newer displayed session",
+      "Offline assistant actual room action still works",
+      "Administrator sensor monitoring loads",
+      "Saved configuration and routing/detection/assistant/performance load in existing Analytics",
+      "Actual scientific PNG charts load and five screenshots saved",
+      "Read-only evaluation empty state works"
+    ],
+    "errors": [],
+    "bundle": [
+      {
+        "file": "controlPages-DriK8g2K.js",
+        "bytes": 22714,
+        "gzip_bytes": 7524
+      },
+      {
+        "file": "evaluationResults-BTl1MMnZ.js",
+        "bytes": 4919,
+        "gzip_bytes": 2330
+      },
+      {
+        "file": "index-CoFMdAl9.js",
+        "bytes": 707799,
+        "gzip_bytes": 177032
+      }
+    ],
+    "performance": [
+      {
+        "scenario": "page_load",
+        "repetition": 0,
+        "wall_to_render_ms": 3742,
+        "navigation_dom_ms": 2307.89999999851,
+        "load_ms": 3097.300000000745
+      },
+      {
+        "scenario": "page_load",
+        "repetition": 1,
+        "wall_to_render_ms": 8244,
+        "navigation_dom_ms": 4666.70000000298,
+        "load_ms": 6562.900000002235
+      },
+      {
+        "scenario": "page_load",
+        "repetition": 2,
+        "wall_to_render_ms": 5815,
+        "navigation_dom_ms": 3330.099999997765,
+        "load_ms": 5151
+      },
+      {
+        "scenario": "normal_interaction",
+        "repetition": 0,
+        "duration_ms": 5278.199999999255,
+        "rendered_frames": 21,
+        "rendered_fps": 3.978629078095367
+      },
+      {
+        "scenario": "normal_interaction",
+        "repetition": 1,
+        "duration_ms": 5486.10000000149,
+        "rendered_frames": 22,
+        "rendered_fps": 4.0101347040691975
+      },
+      {
+        "scenario": "normal_interaction",
+        "repetition": 2,
+        "duration_ms": 5283.199999999255,
+        "rendered_frames": 22,
+        "rendered_fps": 4.16414294367109
+      },
+      {
+        "scenario": "exploded_view",
+        "repetition": 0,
+        "duration_ms": 2028.199999999255,
+        "rendered_frames": 7,
+        "rendered_fps": 3.4513361601432657
+      },
+      {
+        "scenario": "exploded_view",
+        "repetition": 1,
+        "duration_ms": 2036,
+        "rendered_frames": 7,
+        "rendered_fps": 3.43811394891945
+      },
+      {
+        "scenario": "exploded_view",
+        "repetition": 2,
+        "duration_ms": 2040.300000000745,
+        "rendered_frames": 7,
+        "rendered_fps": 3.430868009605178
+      },
+      {
+        "scenario": "multi_floor_route",
+        "repetition": 0,
+        "duration_ms": 2020.699999999255,
+        "rendered_frames": 6,
+        "rendered_fps": 2.969268075420504
+      },
+      {
+        "scenario": "multi_floor_route",
+        "repetition": 1,
+        "duration_ms": 2032.699999999255,
+        "rendered_frames": 7,
+        "rendered_fps": 3.4436955773122278
+      },
+      {
+        "scenario": "multi_floor_route",
+        "repetition": 2,
+        "duration_ms": 2031,
+        "rendered_frames": 7,
+        "rendered_fps": 3.4465780403741997
+      },
+      {
+        "scenario": "frontend_route_update",
+        "invalidation_event_ms": 948.8999999985099,
+        "route_event_ms": 1153.300000000745,
+        "observed_geometry_after_update": 12,
+        "removal_after_handler_ms": 1003.3000000007451,
+        "green_after_invalidation": 0
+      },
+      {
+        "scenario": "active_restriction",
+        "repetition": 0,
+        "duration_ms": 2044.5,
+        "rendered_frames": 5,
+        "rendered_fps": 2.4455857177794083
+      },
+      {
+        "scenario": "active_restriction",
+        "repetition": 1,
+        "duration_ms": 2011.5,
+        "rendered_frames": 5,
+        "rendered_fps": 2.4857071836937608
+      },
+      {
+        "scenario": "active_restriction",
+        "repetition": 2,
+        "duration_ms": 2061.10000000149,
+        "rendered_frames": 6,
+        "rendered_fps": 2.9110669060189522
+      },
+      {
+        "scenario": "frontend_reconnection",
+        "recovery_ms": 1969.5,
+        "cleared_on_disconnect": true
+      }
+    ]
+  }
+}

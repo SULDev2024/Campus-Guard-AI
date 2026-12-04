@@ -1,0 +1,18 @@
+{
+  "name": "campusguard-ai-frontend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}

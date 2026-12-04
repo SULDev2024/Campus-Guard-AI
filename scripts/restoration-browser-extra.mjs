@@ -1,0 +1,23 @@
+await wait(()=>document.querySelector('#dashboard-connection')?.textContent.includes('Connected'))
+if(await page.locator('#student-mode').textContent()!=='Student Navigation'||await page.locator('.mode-switch button').count()!==2)throw Error('Original indoor tabs not restored')
+if(await page.locator('.brand-name small').textContent()!=='Intelligent Campus Safety and Indoor Navigation')throw Error('Incorrect restored subtitle')
+if(await page.locator('#city-app,.maplibregl-canvas,#back-to-city').count()||await page.evaluate(()=>Boolean(window.campusCityDiagnostics)))throw Error('Outdoor interface remains active')
+if(await page.locator('.building-canvas').count()!==1)throw Error('Expected exactly one indoor renderer')
+await page.evaluate(()=>scrollTo(0,0));await shot('student-navigation');await page.locator('#building-viewport').scrollIntoViewIfNeeded();await shot('3d-building')
+checks.push('Restored default Student Navigation, exact subtitle, two original tabs and one 3D renderer; no City Map')
+const routeChecks=[]
+async function restoredRoute(from,to,preference='stairs'){
+ await page.selectOption('#route-source','room-'+from);await page.selectOption('#route-destination','room-'+to);await page.selectOption('#route-preference',preference);await page.click('#calculate-route')
+ await wait(()=>document.querySelector('#route-message').classList.contains('success')&&!campusTwinDiagnostics().cameraAnimating&&campusTwinDiagnostics().floors.every(f=>Math.abs(f.y-f.targetY)<.02))
+ const d=await page.evaluate(()=>campusTwinDiagnostics())
+ if(!d.activeRouteId||d.greenLineCount<1||d.arrowCount<1||d.transitions.some(t=>Math.abs(t.actualY-t.expectedY)>.002)||!d.wallScales.every(s=>s===.22))throw Error('Restored route geometry '+from+'→'+to)
+ if(from[0]!==to[0]&&(!d.floors.filter(f=>Number(f.id.at(-1))>=Math.min(Number(from[0]),Number(to[0]))&&Number(f.id.at(-1))<=Math.max(Number(from[0]),Number(to[0]))).every(f=>f.visible)||d.spacing<5.8))throw Error('Missing multi-floor context')
+ routeChecks.push({from,to,preference,diagnostics:d})
+}
+for(const [from,to]of [['306','101'],['101','306'],['201','306'],['306','201'],['101','106'],['201','206']])await restoredRoute(from,to)
+await restoredRoute('306','101');await page.locator('#building-viewport').scrollIntoViewIfNeeded();await shot('route-306-101');await shot('smart-labels')
+await page.locator('.advanced-view-settings').evaluate(e=>e.open=true);await page.selectOption('#floor-spacing','8');await wait(()=>!campusTwinDiagnostics().cameraAnimating&&campusTwinDiagnostics().floors.every(f=>Math.abs(f.y-f.targetY)<.02));await shot('expanded-floor-spacing');await page.selectOption('#floor-spacing','5.8');await page.locator('.advanced-view-settings').evaluate(e=>e.open=false)
+await restoredRoute('101','306','elevator');await restoredRoute('101','306','step_free');await shot('accessible-navigation')
+await restoredRoute('306','101');await page.setViewportSize({width:390,height:844});await page.locator('#building-viewport').scrollIntoViewIfNeeded();await wait(()=>!campusTwinDiagnostics().cameraAnimating);await page.waitForTimeout(300);if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1))throw Error('Restored mobile overflow');await shot('mobile-navigation');await page.setViewportSize({width:1440,height:900});await page.click('#clear-route');await wait(()=>campusTwinDiagnostics().greenLineCount===0);await page.evaluate(()=>scrollTo(0,0))
+await fs.writeFile('../data/stage9_1_restoration/required-routes.json',JSON.stringify(routeChecks,null,2))
+checks.push('All six required room pairs, additional staircase/elevator/step-free routes, aligned transitions, spacing, clear and 390px mobile UI work with external HTTP blocked')

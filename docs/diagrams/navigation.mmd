@@ -1,0 +1,11 @@
+flowchart TD
+ Input[Selected start and destination] --> Pref[shortest / stairs / elevator / step_free]
+ Geometry[Canonical building.json] --> Graph[95 nodes and 98 edges]
+ Pref --> Filter[Filter blocked and ineligible edges]
+ Graph --> Filter
+ Filter --> Dijkstra[Weighted NetworkX Dijkstra]
+ Dijkstra --> Available{Path available?}
+ Available -->|Yes| Route[Segments and floor transitions]
+ Route --> View[3D route and automatic floor separation]
+ Route --> Steps[Step-by-step instructions]
+ Available -->|No| Error[Explicit unavailable response]

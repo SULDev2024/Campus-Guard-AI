@@ -1,0 +1,10 @@
+recorded_at,configuration_version,stratum,method,requests,available,eligible,correct_unavailable,assistance_required,prohibited_edges,stale_routes
+2026-12-02T19:30:43.809866+00:00,8.2.1,primary_hazard,shortest,1890,1890,1005,0,0,2240,300
+2026-12-02T19:30:43.809866+00:00,8.2.1,primary_hazard,static,1890,1665,1185,225,0,1200,300
+2026-12-02T19:30:43.809866+00:00,8.2.1,primary_hazard,dynamic,1890,1305,1305,585,0,0,0
+2026-12-02T19:30:43.809866+00:00,8.2.1,accessibility,shortest,90,30,30,60,0,0,0
+2026-12-02T19:30:43.809866+00:00,8.2.1,accessibility,static,90,30,30,60,0,0,0
+2026-12-02T19:30:43.809866+00:00,8.2.1,accessibility,dynamic,90,30,30,60,60,0,0
+2026-12-02T19:30:43.809866+00:00,8.2.1,congestion,shortest,90,90,90,0,0,0,0
+2026-12-02T19:30:43.809866+00:00,8.2.1,congestion,static,90,90,90,0,0,0,0
+2026-12-02T19:30:43.809866+00:00,8.2.1,congestion,dynamic,90,90,90,0,0,0,0

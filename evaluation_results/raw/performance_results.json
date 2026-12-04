@@ -1,0 +1,1402 @@
+[
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 0,
+    "latency_ms": 2.4994999985210598,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 1,
+    "latency_ms": 3.069300000788644,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 2,
+    "latency_ms": 19.506500000716187,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 3,
+    "latency_ms": 2.723100005823653,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 4,
+    "latency_ms": 72.14370000292547,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 5,
+    "latency_ms": 2.498199995898176,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 6,
+    "latency_ms": 3.1922999987727962,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 7,
+    "latency_ms": 18.187900001066737,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 8,
+    "latency_ms": 15.882100000453647,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 9,
+    "latency_ms": 18.09529999445658,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 10,
+    "latency_ms": 2.9068000003462657,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 11,
+    "latency_ms": 20.555100003548432,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 12,
+    "latency_ms": 2.642699997522868,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 13,
+    "latency_ms": 2.0642999952542596,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 14,
+    "latency_ms": 2.740899995842483,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 15,
+    "latency_ms": 16.018899994378444,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 16,
+    "latency_ms": 3.095000000030268,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 17,
+    "latency_ms": 22.146499999507796,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 18,
+    "latency_ms": 17.869100003736094,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "health",
+    "path": "/api/health",
+    "repetition": 19,
+    "latency_ms": 2.8255000070203096,
+    "response_bytes": 49,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 0,
+    "latency_ms": 5.261899998004083,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 1,
+    "latency_ms": 5.600799995590933,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 2,
+    "latency_ms": 5.727899995690677,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 3,
+    "latency_ms": 25.025499999173917,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 4,
+    "latency_ms": 3.8633000003756024,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 5,
+    "latency_ms": 22.668999998131767,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 6,
+    "latency_ms": 6.281100002524909,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 7,
+    "latency_ms": 4.0499000024283305,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 8,
+    "latency_ms": 16.843500001414213,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 9,
+    "latency_ms": 4.696500000136439,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 10,
+    "latency_ms": 5.762800006777979,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 11,
+    "latency_ms": 21.94459999736864,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 12,
+    "latency_ms": 17.126899998402223,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 13,
+    "latency_ms": 15.80180000019027,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 14,
+    "latency_ms": 15.89570000214735,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 15,
+    "latency_ms": 4.407699998409953,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 16,
+    "latency_ms": 17.46179999463493,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 17,
+    "latency_ms": 5.241200000455137,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 18,
+    "latency_ms": 4.397800003062002,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "sensors",
+    "path": "/api/sensors",
+    "repetition": 19,
+    "latency_ms": 5.473600002005696,
+    "response_bytes": 46547,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 0,
+    "latency_ms": 16.504899998835754,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 1,
+    "latency_ms": 28.734700004861224,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 2,
+    "latency_ms": 15.238599997246638,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 3,
+    "latency_ms": 2.559300002758391,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 4,
+    "latency_ms": 3.426999996008817,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 5,
+    "latency_ms": 17.264699999941513,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 6,
+    "latency_ms": 16.066999996837694,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 7,
+    "latency_ms": 25.3755999947316,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 8,
+    "latency_ms": 16.210900001169648,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 9,
+    "latency_ms": 17.322200001217425,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 10,
+    "latency_ms": 10.302700000465848,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 11,
+    "latency_ms": 14.392500001122244,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 12,
+    "latency_ms": 16.468599998916034,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 13,
+    "latency_ms": 21.928599999228027,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 14,
+    "latency_ms": 24.896099996112753,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 15,
+    "latency_ms": 20.770499999343883,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 16,
+    "latency_ms": 25.34880000166595,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 17,
+    "latency_ms": 24.22369999840157,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 18,
+    "latency_ms": 19.363500003237277,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "risk",
+    "path": "/api/risk/building",
+    "repetition": 19,
+    "latency_ms": 2.2562000012840144,
+    "response_bytes": 3060,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 0,
+    "latency_ms": 6.135299998277333,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 1,
+    "latency_ms": 8.482699995511211,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 2,
+    "latency_ms": 4.251899998052977,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 3,
+    "latency_ms": 16.518000003998168,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 4,
+    "latency_ms": 20.784500004083384,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 5,
+    "latency_ms": 22.7697000009357,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 6,
+    "latency_ms": 18.171399999118876,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 7,
+    "latency_ms": 5.325799997081049,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 8,
+    "latency_ms": 14.339000001200475,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 9,
+    "latency_ms": 18.29810000344878,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 10,
+    "latency_ms": 21.01799999945797,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 11,
+    "latency_ms": 18.62019999680342,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 12,
+    "latency_ms": 20.944500000041444,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 13,
+    "latency_ms": 19.18850000220118,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 14,
+    "latency_ms": 20.513100003881846,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 15,
+    "latency_ms": 23.82880000368459,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 16,
+    "latency_ms": 16.625999996904284,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 17,
+    "latency_ms": 7.035900001937989,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 18,
+    "latency_ms": 5.076999994344078,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "navigation",
+    "path": "/api/navigation/route",
+    "repetition": 19,
+    "latency_ms": 5.117599997902289,
+    "response_bytes": 11773,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 0,
+    "latency_ms": 52.60920000000624,
+    "response_bytes": 103881,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 1,
+    "latency_ms": 34.66879999905359,
+    "response_bytes": 103882,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 2,
+    "latency_ms": 38.17909999634139,
+    "response_bytes": 103882,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 3,
+    "latency_ms": 38.439699994341936,
+    "response_bytes": 103882,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 4,
+    "latency_ms": 49.73210000025574,
+    "response_bytes": 103880,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 5,
+    "latency_ms": 41.89739999856101,
+    "response_bytes": 103882,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 6,
+    "latency_ms": 58.57810000452446,
+    "response_bytes": 103882,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 7,
+    "latency_ms": 49.74769999535056,
+    "response_bytes": 103882,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 8,
+    "latency_ms": 52.26019999827258,
+    "response_bytes": 103882,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 9,
+    "latency_ms": 43.25760000210721,
+    "response_bytes": 103881,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 10,
+    "latency_ms": 50.00750000181142,
+    "response_bytes": 103882,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 11,
+    "latency_ms": 46.44900000130292,
+    "response_bytes": 103881,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 12,
+    "latency_ms": 625.7704999952693,
+    "response_bytes": 103884,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 13,
+    "latency_ms": 41.3193999993382,
+    "response_bytes": 103528,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 14,
+    "latency_ms": 46.02819999854546,
+    "response_bytes": 103528,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 15,
+    "latency_ms": 43.38909999933094,
+    "response_bytes": 103527,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 16,
+    "latency_ms": 45.18899999675341,
+    "response_bytes": 103528,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 17,
+    "latency_ms": 57.37370000133524,
+    "response_bytes": 103528,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 18,
+    "latency_ms": 36.838399995758664,
+    "response_bytes": 103528,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "emergency",
+    "path": "/api/emergency/route",
+    "repetition": 19,
+    "latency_ms": 55.23919999541249,
+    "response_bytes": 103528,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 0,
+    "latency_ms": 16.11140000022715,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 1,
+    "latency_ms": 15.298999998776708,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 2,
+    "latency_ms": 13.522900000680238,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 3,
+    "latency_ms": 17.540300003020093,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 4,
+    "latency_ms": 17.46899999852758,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 5,
+    "latency_ms": 24.480899999616668,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 6,
+    "latency_ms": 31.98089999932563,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 7,
+    "latency_ms": 25.90589999454096,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 8,
+    "latency_ms": 16.7141999991145,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 9,
+    "latency_ms": 20.131600002059713,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 10,
+    "latency_ms": 24.375000000873115,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 11,
+    "latency_ms": 17.65289999457309,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 12,
+    "latency_ms": 19.981299999926705,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 13,
+    "latency_ms": 14.484200000879355,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 14,
+    "latency_ms": 16.630000005534384,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 15,
+    "latency_ms": 17.51539999531815,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 16,
+    "latency_ms": 18.189000002166722,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 17,
+    "latency_ms": 18.411299999570474,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 18,
+    "latency_ms": 17.980800002987962,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "dashboard",
+    "path": "/api/dashboard/overview",
+    "repetition": 19,
+    "latency_ms": 31.529299994872417,
+    "response_bytes": 1949,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 0,
+    "latency_ms": 2.4227999965660274,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 1,
+    "latency_ms": 2.8682999982265756,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 2,
+    "latency_ms": 3.37730000319425,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 3,
+    "latency_ms": 2.9137000019545667,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 4,
+    "latency_ms": 2.960599995276425,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 5,
+    "latency_ms": 2.522299997508526,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 6,
+    "latency_ms": 3.1593999956385233,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 7,
+    "latency_ms": 12.215299997478724,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 8,
+    "latency_ms": 20.072400002391078,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 9,
+    "latency_ms": 9.966800003894605,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 10,
+    "latency_ms": 22.401399997761473,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 11,
+    "latency_ms": 3.933299994969275,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 12,
+    "latency_ms": 15.030599999590777,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 13,
+    "latency_ms": 20.2729000011459,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 14,
+    "latency_ms": 22.759400002541952,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 15,
+    "latency_ms": 3.5098000007565133,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 16,
+    "latency_ms": 21.957900004053954,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 17,
+    "latency_ms": 3.4918000019388273,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 18,
+    "latency_ms": 4.3194000027142465,
+    "response_bytes": 1014,
+    "status": 200
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.749861+00:00",
+    "configuration_version": "8.2.1",
+    "endpoint": "assistant",
+    "path": "/api/assistant/message",
+    "repetition": 19,
+    "latency_ms": 3.1784999955561943,
+    "response_bytes": 1014,
+    "status": 200
+  }
+]

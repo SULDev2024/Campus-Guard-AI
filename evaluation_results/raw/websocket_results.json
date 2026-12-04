@@ -1,0 +1,103 @@
+[
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "sensor_update",
+    "index": 0,
+    "bytes": 42710,
+    "interval_ms": null
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "sensor_update",
+    "index": 1,
+    "bytes": 42710,
+    "interval_ms": 1474.1177999967476
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "sensor_update",
+    "index": 2,
+    "bytes": 42710,
+    "interval_ms": 1557.1754999982659
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "sensor_update",
+    "index": 3,
+    "bytes": 42692,
+    "interval_ms": 1526.1507000031997
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "sensor_update",
+    "index": 4,
+    "bytes": 42710,
+    "interval_ms": 1505.9649999966496
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "sensor_update",
+    "index": 5,
+    "bytes": 42718,
+    "interval_ms": 1701.547100004973
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "sensor_update",
+    "index": 6,
+    "bytes": 42711,
+    "interval_ms": 1504.8876000000746
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "sensor_update",
+    "index": 7,
+    "bytes": 42713,
+    "interval_ms": 1842.3764999970444
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "route_invalidated",
+    "latency_ms": 75.29839999915566,
+    "bytes": 169,
+    "version": 2
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "route_update",
+    "latency_ms": 80.95289999619126,
+    "bytes": 88056,
+    "version": 2
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "reconnect_snapshot",
+    "latency_ms": 17.836999999417458,
+    "version": 2
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "incident_delivery_from_scenario_start",
+    "latency_ms": 4433.0274000021745,
+    "bytes": 1023
+  },
+  {
+    "recorded_at": "2026-12-02T19:27:19.757689+00:00",
+    "configuration_version": "8.2.1",
+    "kind": "incident_reading_timestamp_to_receive",
+    "latency_ms": 543.202,
+    "bytes": 1023
+  }
+]

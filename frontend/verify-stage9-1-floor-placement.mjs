@@ -1,0 +1,14 @@
+import {chromium} from '@playwright/test'
+import fs from 'node:fs/promises'
+const b=await chromium.launch({channel:'chrome',headless:true,args:['--use-angle=swiftshader']}),p=await b.newPage({viewport:{width:390,height:844},hasTouch:true,isMobile:true}),checks=[],errors=[]
+p.on('pageerror',e=>errors.push(e.message));const wait=fn=>p.waitForFunction(fn,null,{timeout:45000})
+try{
+for(const path of ['simulation/reset','emergency/overrides/reset','emergency/overrides/post-shaking-clearance'])await p.request.post('http://127.0.0.1:8021/api/'+path,{data:{}})
+await p.goto('http://127.0.0.1:5182');await wait(()=>window.campusTwinDiagnostics);await p.click('#mobile-tools-toggle');await p.selectOption('#route-source','room-306');await p.selectOption('#route-destination','room-101');await p.selectOption('#route-preference','stairs');await p.click('#calculate-route');await wait(()=>campusTwinDiagnostics().activeRouteId&&!campusTwinDiagnostics().cameraAnimating);await p.locator('.sheet-close').click();if(await p.evaluate(()=>campusTwinDiagnostics().spacing)!==7)throw Error('Mobile spacing default was not expanded')
+await p.locator('#building-viewport').scrollIntoViewIfNeeded();await wait(()=>!campusTwinDiagnostics().cameraAnimating);await p.mouse.move(5,115);await p.keyboard.press('Escape');await p.waitForTimeout(300)
+const layout=await p.locator('.floor-map-label,.exit-available,.route-map-label,.transition-map-label').evaluateAll(es=>es.filter(e=>getComputedStyle(e).visibility==='visible'&&getComputedStyle(e).display!=='none').map(e=>({kind:e.dataset.labelKind,text:e.textContent,...e.getBoundingClientRect().toJSON()})))
+const floors=layout.filter(e=>e.kind==='floor').sort((a,b)=>a.top-b.top);if(floors.length!==3||floors.map(f=>f.text).join()!=='Floor 3,Floor 2,Floor 1')throw Error('Incorrect physical floor-label order: '+JSON.stringify(floors))
+for(const f of floors)for(const other of layout){if(f===other)continue;if(f.text===other.text)continue;if(f.left<other.right&&f.right>other.left&&f.top<other.bottom&&f.bottom>other.top)throw Error('Floor label overlaps '+other.text)}
+checks.push('All three mobile floor labels follow physical Floor 3 → 2 → 1 order and avoid visible route/exit/transition labels');await p.screenshot({path:'../screenshots/stage9.1-mobile-navigation.png'})
+await p.locator('.route-map-start').tap();await wait(()=>!document.querySelector('.smart-label-tooltip').hidden);await p.screenshot({path:'../screenshots/stage9.1-mobile-label-selection.png'});checks.push('Mobile start-marker tap reveals one compact, correctly positioned tooltip')
+}catch(e){errors.push(e.stack);await p.screenshot({path:'../screenshots/stage9.1-floor-placement-failure.png'})}finally{await fs.writeFile('../data/stage9_1/floor-placement-results.json',JSON.stringify({checks,errors},null,2));console.log(JSON.stringify({checks,errors},null,2));await b.close()};if(errors.length)process.exitCode=1

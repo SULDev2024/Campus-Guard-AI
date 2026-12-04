@@ -1,0 +1,15 @@
+flowchart TD
+ Sensors[90 virtual sensors] --> Samples[Shared simulation cycle]
+ Samples --> Quality[Validate freshness, status and values]
+ Quality --> Features[Bounded rolling features and rates]
+ Features --> Rules[Persistence rules and sensor corroboration]
+ Features --> Forest[Environmental and vibration Isolation Forest]
+ Forest --> Model[Persistent anomaly events]
+ Rules --> Risk[Risk assessment and aggregation]
+ Forest --> Risk
+ Model --> Risk
+ Risk --> Incidents[Deduplicated incident lifecycle]
+ Incidents --> Store[SQLite persistence]
+ Incidents --> Broadcast[WebSocket snapshots and changes]
+ Broadcast --> Users[Student hazards and administrator monitoring]
+ Incidents --> Emergency[Emergency refresh on changed hazard signature]

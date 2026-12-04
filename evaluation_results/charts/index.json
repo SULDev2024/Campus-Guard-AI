@@ -1,0 +1,82 @@
+[
+  {
+    "name": "routing_comparison",
+    "title": "Actual routing decisions",
+    "url": "/api/evaluation/charts/routing_comparison.png"
+  },
+  {
+    "name": "prohibited_edges",
+    "title": "Prohibited-edge traversals",
+    "url": "/api/evaluation/charts/prohibited_edges.png"
+  },
+  {
+    "name": "route_availability",
+    "title": "Modeled eligible route availability",
+    "url": "/api/evaluation/charts/route_availability.png"
+  },
+  {
+    "name": "route_latency",
+    "title": "Routing calculation latency",
+    "url": "/api/evaluation/charts/route_latency.png"
+  },
+  {
+    "name": "dynamic_latency",
+    "title": "Dynamic session broadcasts",
+    "url": "/api/evaluation/charts/dynamic_latency.png"
+  },
+  {
+    "name": "matched_distance",
+    "title": "Matched eligible routes only",
+    "url": "/api/evaluation/charts/matched_distance.png"
+  },
+  {
+    "name": "detection_confusion",
+    "title": "Synthetic sample confusion matrices",
+    "url": "/api/evaluation/charts/detection_confusion.png"
+  },
+  {
+    "name": "detection_metrics",
+    "title": "Synthetic outlier metrics",
+    "url": "/api/evaluation/charts/detection_metrics.png"
+  },
+  {
+    "name": "detection_delay",
+    "title": "Detected incident delay (misses reported separately)",
+    "url": "/api/evaluation/charts/detection_delay.png"
+  },
+  {
+    "name": "normal_alerts",
+    "title": "Normal-sequence disaster alerts",
+    "url": "/api/evaluation/charts/normal_alerts.png"
+  },
+  {
+    "name": "assistant_intents",
+    "title": "Offline assistant intent accuracy",
+    "url": "/api/evaluation/charts/assistant_intents.png"
+  },
+  {
+    "name": "assistant_tasks",
+    "title": "Exact assistant task success",
+    "url": "/api/evaluation/charts/assistant_tasks.png"
+  },
+  {
+    "name": "assistant_latency",
+    "title": "Assistant response latency",
+    "url": "/api/evaluation/charts/assistant_latency.png"
+  },
+  {
+    "name": "api_performance",
+    "title": "Sequential one-client loopback HTTP",
+    "url": "/api/evaluation/charts/api_performance.png"
+  },
+  {
+    "name": "websocket_latency",
+    "title": "Observed WebSocket events (n = 1 per event)",
+    "url": "/api/evaluation/charts/websocket_latency.png"
+  },
+  {
+    "name": "frontend_rendering",
+    "title": "Headless Chrome / software GPU rendering",
+    "url": "/api/evaluation/charts/frontend_rendering.png"
+  }
+]

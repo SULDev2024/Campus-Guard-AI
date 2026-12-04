@@ -1,0 +1,13 @@
+flowchart TD
+ User[Natural-language request] --> Intent[Deterministic intent and entity recognition]
+ Intent --> Context[Conversation context and missing-slot clarification]
+ Context --> Tool[Typed supported application tool]
+ Tool --> Query[Read room, route, sensors, risks or incidents]
+ Tool --> Persist{Persistent action requested?}
+ Persist -->|Yes| Prepare[Prepare explicit expiring confirmation]
+ Prepare --> Confirm{Valid confirmation in student mode?}
+ Confirm -->|Yes| Commit[Commit local session or assistance action]
+ Confirm -->|No| Stop[No persistent change]
+ Query --> Reply[Response and supported frontend visualization]
+ Commit --> Reply
+ Persist -->|No| Reply

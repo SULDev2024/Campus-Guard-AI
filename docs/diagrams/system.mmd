@@ -1,0 +1,22 @@
+flowchart LR
+ Student[Student Navigation] --> UI[Vite and vanilla JavaScript]
+ Admin[Administrator Control Center] --> UI
+ UI <--> Three[Three.js digital twin]
+ UI <-->|REST and three WebSocket streams| API[FastAPI monolith]
+ API --> Nav[NetworkX navigation engine]
+ API --> Assistant[Offline deterministic assistant]
+ Assistant --> Nav
+ Assistant --> Emergency[Emergency routing and sessions]
+ Sensors[Virtual IoT simulator] --> Detection[Rules and Isolation Forest]
+ Detection --> Emergency
+ API --> Sensors
+ API --> Detection
+ API --> Emergency
+ Sensors --> DB[(SQLite)]
+ Detection --> DB
+ Emergency --> DB
+ API --> Saved[Read-only scientific results]
+ Eval[Offline evaluation modules] --> Saved
+ Eval --> Nav
+ Eval --> Detection
+ Eval --> Emergency

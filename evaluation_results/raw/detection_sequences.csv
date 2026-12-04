@@ -1,0 +1,73 @@
+recorded_at,configuration_version,experiment_id,seed,scenario,method,seconds,sensor_observations,expected_incidents,detected_incidents,missed_incidents,false_disaster_alerts,disaster_alerts,detection_delay_seconds,recovery_delay_seconds,max_severity,severity_sequence,incident_types,resolved
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:normal:rules,701,normal,rules,180,16200,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:normal:hybrid,701,normal,hybrid,180,16200,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:occupancy:rules,701,occupancy,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:occupancy:hybrid,701,occupancy,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:smoke_fluctuation:rules,701,smoke_fluctuation,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:smoke_fluctuation:hybrid,701,smoke_fluctuation,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:gradual:rules,701,gradual,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:gradual:hybrid,701,gradual,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:fire:rules,701,fire,rules,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""potential_fire""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:fire:hybrid,701,fire,hybrid,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""environmental_anomaly"", ""potential_fire""]",2
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:shaking:rules,701,shaking,rules,65,5850,1,1,0,0,1,2,4,critical,"[""high"", ""critical""]","[""abnormal_shaking""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:shaking:hybrid,701,shaking,hybrid,65,5850,1,1,0,0,1,2,4,critical,"[""high"", ""critical""]","[""abnormal_shaking""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:isolated_vibration:rules,701,isolated_vibration,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:isolated_vibration:hybrid,701,isolated_vibration,hybrid,65,5850,0,0,0,0,0,,,,[],"[""isolated_vibration_anomaly""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:temperature_spike:rules,701,temperature_spike,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:temperature_spike:hybrid,701,temperature_spike,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:sensor_failure:rules,701,sensor_failure,rules,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:sensor_failure:hybrid,701,sensor_failure,hybrid,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:missing:rules,701,missing,rules,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:missing:hybrid,701,missing,hybrid,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:stale:rules,701,stale,rules,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:stale:hybrid,701,stale,hybrid,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:recovery:rules,701,recovery,rules,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""potential_fire""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,701:recovery:hybrid,701,recovery,hybrid,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""environmental_anomaly"", ""potential_fire""]",2
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:normal:rules,1701,normal,rules,180,16200,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:normal:hybrid,1701,normal,hybrid,180,16200,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:occupancy:rules,1701,occupancy,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:occupancy:hybrid,1701,occupancy,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:smoke_fluctuation:rules,1701,smoke_fluctuation,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:smoke_fluctuation:hybrid,1701,smoke_fluctuation,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:gradual:rules,1701,gradual,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:gradual:hybrid,1701,gradual,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:fire:rules,1701,fire,rules,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""potential_fire""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:fire:hybrid,1701,fire,hybrid,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""environmental_anomaly"", ""potential_fire""]",2
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:shaking:rules,1701,shaking,rules,65,5850,1,1,0,0,1,2,4,critical,"[""high"", ""critical""]","[""abnormal_shaking""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:shaking:hybrid,1701,shaking,hybrid,65,5850,1,1,0,0,1,2,4,critical,"[""high"", ""critical""]","[""abnormal_shaking""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:isolated_vibration:rules,1701,isolated_vibration,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:isolated_vibration:hybrid,1701,isolated_vibration,hybrid,65,5850,0,0,0,0,0,,,,[],"[""isolated_vibration_anomaly""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:temperature_spike:rules,1701,temperature_spike,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:temperature_spike:hybrid,1701,temperature_spike,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:sensor_failure:rules,1701,sensor_failure,rules,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:sensor_failure:hybrid,1701,sensor_failure,hybrid,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:missing:rules,1701,missing,rules,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:missing:hybrid,1701,missing,hybrid,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:stale:rules,1701,stale,rules,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:stale:hybrid,1701,stale,hybrid,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:recovery:rules,1701,recovery,rules,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""potential_fire""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,1701:recovery:hybrid,1701,recovery,hybrid,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""environmental_anomaly"", ""potential_fire""]",2
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:normal:rules,2701,normal,rules,180,16200,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:normal:hybrid,2701,normal,hybrid,180,16200,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:occupancy:rules,2701,occupancy,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:occupancy:hybrid,2701,occupancy,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:smoke_fluctuation:rules,2701,smoke_fluctuation,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:smoke_fluctuation:hybrid,2701,smoke_fluctuation,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:gradual:rules,2701,gradual,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:gradual:hybrid,2701,gradual,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:fire:rules,2701,fire,rules,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""potential_fire""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:fire:hybrid,2701,fire,hybrid,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""environmental_anomaly"", ""potential_fire""]",2
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:shaking:rules,2701,shaking,rules,65,5850,1,1,0,0,1,2,4,critical,"[""high"", ""critical""]","[""abnormal_shaking""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:shaking:hybrid,2701,shaking,hybrid,65,5850,1,1,0,0,1,2,4,critical,"[""high"", ""critical""]","[""abnormal_shaking""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:isolated_vibration:rules,2701,isolated_vibration,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:isolated_vibration:hybrid,2701,isolated_vibration,hybrid,65,5850,0,0,0,0,0,,,,[],"[""isolated_vibration_anomaly""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:temperature_spike:rules,2701,temperature_spike,rules,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:temperature_spike:hybrid,2701,temperature_spike,hybrid,65,5850,0,0,0,0,0,,,,[],[],0
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:sensor_failure:rules,2701,sensor_failure,rules,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:sensor_failure:hybrid,2701,sensor_failure,hybrid,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:missing:rules,2701,missing,rules,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:missing:hybrid,2701,missing,hybrid,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:stale:rules,2701,stale,rules,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:stale:hybrid,2701,stale,hybrid,65,5850,0,0,0,0,0,,,,[],"[""sensor_failure""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:recovery:rules,2701,recovery,rules,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""potential_fire""]",1
+2026-12-02T19:26:36.857000+00:00,8.2.1,2701:recovery:hybrid,2701,recovery,hybrid,65,5850,1,1,0,0,1,1,4,critical,"[""warning"", ""high"", ""critical""]","[""environmental_anomaly"", ""potential_fire""]",2

@@ -1,0 +1,310 @@
+
+  VITE v8.4.0  ready in 510 ms
+
+  ➜  Local:   http://127.0.0.1:23088/
+INFO:     Started server process [12016]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:23087 (Press CTRL+C to quit)
+INFO:     127.0.0.1:22418 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22422 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22423 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22424 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22425 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22426 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22427 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22428 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22429 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22430 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22431 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22432 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22433 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22434 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22435 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22436 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22437 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22438 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22439 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22440 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22441 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22442 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22443 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22444 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22445 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22446 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22447 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22448 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22449 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22450 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22451 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22452 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22453 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22454 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22455 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22456 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22457 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22458 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22459 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22460 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22461 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22462 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22463 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22464 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22465 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22466 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22467 - "GET /api/sensors HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22468 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22469 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22470 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22471 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22472 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22473 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22474 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22475 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22476 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22477 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22478 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22479 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22480 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22481 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22482 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22483 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22484 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22485 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22486 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22487 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22488 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22489 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22490 - "GET /api/risk/building HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22491 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22492 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22493 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22494 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22495 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22496 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22497 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22498 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22499 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22500 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22501 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22502 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22503 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22504 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22505 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22506 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22507 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22508 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22509 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22510 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22511 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22512 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22513 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22514 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22515 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22516 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22517 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22518 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22519 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22520 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22521 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22522 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22523 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22524 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22526 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22527 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22528 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22529 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22530 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22531 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22532 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22533 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22534 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22535 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22536 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22537 - "POST /api/emergency/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22538 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22540 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22541 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22542 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22543 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22544 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22545 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22546 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22547 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22548 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22549 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22550 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22551 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22552 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22553 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22554 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22555 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22556 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22557 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22558 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22559 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22560 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22561 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22562 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22563 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22564 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22565 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22566 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22567 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22568 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22569 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22570 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22571 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22572 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22573 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22574 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22575 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22576 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22577 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22578 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22579 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22580 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22581 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22582 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22583 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22584 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22585 - "WebSocket /ws/sensors" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:22588 - "POST /api/emergency/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22589 - "WebSocket /ws/emergency?session_id=evac-47d1a7e61667" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:22590 - "POST /api/emergency/overrides HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22591 - "WebSocket /ws/emergency?session_id=evac-47d1a7e61667" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:22592 - "POST /api/emergency/sessions/evac-47d1a7e61667/end HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22593 - "POST /api/emergency/overrides/reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22594 - "WebSocket /ws/incidents" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:22595 - "POST /api/simulation/scenario HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22597 - "POST /api/simulation/reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22598 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22599 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22600 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22601 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22602 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22603 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22604 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:22605 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39094 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39096 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39097 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39098 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39099 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39100 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39101 - "GET /api/emergency/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39102 - "POST /api/emergency/overrides/post-shaking-clearance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39115 - "WebSocket /ws/sensors" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39117 - "GET /api/emergency/assistance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39118 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39119 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39121 - "WebSocket /ws/incidents" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39116 - "GET /api/incidents?limit=8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39124 - "WebSocket /ws/emergency" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39125 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39134 - "WebSocket /ws/sensors" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39135 - "GET /api/emergency/assistance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39133 - "GET /api/incidents?limit=8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39136 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39137 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39139 - "WebSocket /ws/incidents" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39141 - "WebSocket /ws/emergency" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39144 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39152 - "WebSocket /ws/sensors" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39154 - "GET /api/emergency/assistance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39155 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39156 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39153 - "GET /api/incidents?limit=8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39158 - "WebSocket /ws/incidents" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39160 - "WebSocket /ws/emergency" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39161 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39163 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39165 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39167 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39169 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39172 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39174 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39178 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39180 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39186 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39184 - "POST /api/navigation/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39188 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39190 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39192 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39195 - "POST /api/emergency/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39197 - "WebSocket /ws/emergency?session_id=evac-cdd7b5c8e612" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:39199 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39200 - "GET /api/dashboard/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39200 - "GET /api/emergency/sessions/evac-cdd7b5c8e612 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39200 - "POST /api/emergency/overrides HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39202 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39200 - "GET /api/emergency/sessions/evac-cdd7b5c8e612 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14297 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14299 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14301 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14303 - "WebSocket /ws/emergency?session_id=evac-cdd7b5c8e612" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:14305 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14307 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14309 - "POST /api/emergency/sessions/evac-cdd7b5c8e612/end HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14310 - "POST /api/emergency/overrides/reset HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14312 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14310 - "POST /api/emergency/overrides/post-shaking-clearance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14315 - "POST /api/emergency/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14317 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14319 - "POST /api/emergency/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:14322 - "WebSocket /ws/emergency?session_id=evac-ce309821d675" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:14324 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65127 - "POST /api/emergency/sessions/evac-33bd81d7624f/end HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65128 - "POST /api/emergency/sessions/evac-ce309821d675/end HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65131 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65133 - "POST /api/assistant/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65135 - "GET /api/emergency/assistance HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65138 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65140 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65142 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65148 - "GET /api/sensors/room/room-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65149 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65150 - "GET /api/evaluation/results HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65147 - "GET /api/dashboard/analytics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65156 - "GET /api/sensors/sensor-air_quality-room-101/history?limit=120 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65153 - "GET /api/sensors/sensor-temperature-room-101/history?limit=120 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65155 - "GET /api/sensors/sensor-smoke-room-101/history?limit=120 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65160 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65159 - "GET /api/evaluation/charts/routing_comparison.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65162 - "GET /api/evaluation/charts/prohibited_edges.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65165 - "GET /api/evaluation/charts/route_availability.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65166 - "GET /api/evaluation/charts/route_latency.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65169 - "GET /api/evaluation/charts/dynamic_latency.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65170 - "GET /api/evaluation/charts/matched_distance.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65172 - "GET /api/evaluation/charts/detection_confusion.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65176 - "GET /api/evaluation/charts/detection_metrics.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65177 - "GET /api/evaluation/charts/detection_delay.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65178 - "GET /api/evaluation/charts/normal_alerts.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65180 - "GET /api/evaluation/charts/assistant_intents.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65183 - "GET /api/evaluation/charts/assistant_tasks.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65184 - "GET /api/evaluation/charts/assistant_latency.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65186 - "GET /api/evaluation/charts/api_performance.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65188 - "GET /api/evaluation/charts/websocket_latency.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65190 - "GET /api/evaluation/charts/frontend_rendering.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65191 - "GET /api/evaluation/results HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65194 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65197 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65199 - "GET /api/dashboard/overview HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65203 - "GET /api/sensors/room/room-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65205 - "GET /api/dashboard/overview HTTP/1.1" 200 OK

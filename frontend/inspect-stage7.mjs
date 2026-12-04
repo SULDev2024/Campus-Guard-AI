@@ -1,0 +1,10 @@
+import {chromium} from '@playwright/test'
+const browser=await chromium.launch({channel:'chrome',headless:true,args:['--use-angle=swiftshader']})
+const page=await browser.newPage({viewport:{width:1600,height:1100}})
+page.on('pageerror',e=>console.log('ERROR',e.message))
+await page.goto('http://127.0.0.1:5177');await page.waitForTimeout(2500)
+await page.screenshot({path:'../screenshots/stage7-student-navigation.png',fullPage:true})
+await page.click('#admin-mode');await page.waitForTimeout(1000)
+await page.screenshot({path:'../screenshots/stage7-control-center.png',fullPage:true})
+console.log(await page.locator('#dashboard-connection').textContent())
+await browser.close()

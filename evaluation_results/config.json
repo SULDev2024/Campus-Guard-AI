@@ -1,0 +1,15 @@
+{
+  "version": "8.2.1",
+  "mode": "full",
+  "seeds": [
+    701,
+    1701,
+    2701
+  ],
+  "repetitions": 5,
+  "api_repetitions": 20,
+  "normal_seconds": 180,
+  "sequence_seconds": 65,
+  "warmup": 3,
+  "output": "F:\\CampusGuard-AI\\evaluation_results"
+}

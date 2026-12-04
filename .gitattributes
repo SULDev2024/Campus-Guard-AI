@@ -1,0 +1,7 @@
+* text=auto
+*.md text eol=lf
+*.svg text eol=lf
+*.png binary
+*.ps1 text eol=crlf
+# Original scientific evidence must retain exact SHA-256 bytes on every platform.
+evaluation_results/** -text

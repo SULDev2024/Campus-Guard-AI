@@ -1,0 +1,42 @@
+# Dependencies, generated models and builds
+node_modules/
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+frontend/dist/
+backend/artifacts/
+# Local state, environments and recoverable evidence
+data/
+backend/data/
+.env
+.env.*
+!.env.example
+*.local
+*.sqlite3
+*.sqlite3-*
+*.db
+*.zip
+*.webm
+*.mp4
+*.log
+# Preserve all 72 original scientific artifacts, including historical logs
+!evaluation_results/**/*.log
+submission/
+demo_video/
+screenshots/*
+!screenshots/restored-*.png
+frontend/.publication-*
+scripts/.publication-*
+frontend/.restoration-*
+frontend/.restored-browser-run.mjs
+frontend/test-results/
+frontend/playwright-report/
+backend/stage5-*.json
+backend/test-results.txt
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+GITHUB_PUBLICATION_REPORT.md

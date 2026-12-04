@@ -1,0 +1,91 @@
+erDiagram
+    readings {
+        integer id PK
+        text sensor_id
+        text sensor_type
+        real value
+        text unit
+        text timestamp
+        text status
+        text scenario
+    }
+    incidents {
+        text incident_id PK
+        text correlation_key
+        text incident_type
+        text severity
+        text building_id
+        text floor_ids
+        text affected_location_ids
+        text supporting_sensor_ids
+        text detected_at
+        text last_updated_at
+        text status
+        text acknowledged_at
+        text resolved_at
+        text explanation
+        text data_source
+        text risk_assessment_history
+    }
+    incident_events {
+        integer id PK
+        text incident_id
+        text action
+        text severity
+        text status
+        text timestamp
+        text detail
+    }
+    risk_assessment_history {
+        integer id PK
+        text location_id
+        text floor_id
+        text risk_level
+        integer risk_score
+        text incident_type
+        text sensor_ids
+        text reasons
+        text data_quality
+        text timestamp
+        text source
+    }
+    detection_metadata {
+        text key PK
+        text value
+        text updated_at
+    }
+    emergency_sessions {
+        text id PK
+        text payload
+        text updated_at
+    }
+    emergency_routes {
+        integer id PK
+        text session_id
+        integer version
+        text payload
+        text created_at
+    }
+    emergency_assistance {
+        text id PK
+        text payload
+        text updated_at
+    }
+    emergency_overrides {
+        text id PK
+        text payload
+        text updated_at
+    }
+    emergency_override_history {
+        integer id PK
+        text payload
+        text created_at
+    }
+    control_events {
+        integer id PK
+        text category
+        text reference
+        text action
+        text timestamp
+        text payload
+    }
